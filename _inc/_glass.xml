@@ -135,6 +135,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffffa0</color>
 			<glowColor>00000000</glowColor>
 			<fontSize>0.0145</fontSize>
+			<forceUppercase>false</forceUppercase>
 		</text>
 
 		<text name="customNameBar,bindingBar01,bindingBar02,bindingBar03,bindingBar04,bindingBar05,bindingBar06,bindingBar07,bindingBar08" extra="true">
@@ -142,6 +143,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffffb0</color>
 			<glowColor>00000000</glowColor>
 			<fontSize>0.0155</fontSize>
+			<forceUppercase>false</forceUppercase>
 		</text>
 
 		<!-- game count chip under the selected card -->
@@ -159,7 +161,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</text>
 
 		<text name="glassCount" extra="true">
-			<text>{system:total} GAMES</text>
+			<text>{system:total} games</text>
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.0185</fontSize>
 			<color>ffffffe6</color>
@@ -169,7 +171,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<size>0.14 0.04</size>
 			<alignment>center</alignment>
 			<verticalAlignment>center</verticalAlignment>
-			<forceUppercase>true</forceUppercase>
+			<forceUppercase>false</forceUppercase>
 			<zIndex>20</zIndex>
 		</text>
 
@@ -248,7 +250,15 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<primaryColor>ffffffd0</primaryColor>
 			<secondaryColor>ffffffd0</secondaryColor>
 			<glowColor>00000000</glowColor>
+			<forceUppercase>false</forceUppercase>
+			<selectorImagePath>./glass/selector.png</selectorImagePath>
+			<selectorColor>${overlay.colorset}d0</selectorColor>
+			<selectedColor>ffffff</selectedColor>
 		</textlist>
+
+		<text name="md_name,md_description,systemFullNameRandomVideo">
+			<forceUppercase>false</forceUppercase>
+		</text>
 
 	</view>
 

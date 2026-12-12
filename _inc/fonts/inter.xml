@@ -1,0 +1,14 @@
+<!--
+HEXA Theme for Retrobat 4+ / Batocera v32+
+By Helmic
+
+Inter (SIL Open Font License, see _inc/liscences/license-inter-font.txt)
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+    <variables><font1>Inter-SemiBold.otf</font1></variables>
+
+</theme>

@@ -71,9 +71,10 @@ By Helmic
 
 <!--FONTS-->
 
-    <!--FONT2--><variables><font2>DJB Get Digital.ttf</font2></variables>
+    <!--FONT2--><variables><font2>Inter-Medium.otf</font2></variables>
  
 	<subset name="themeFont" displayName="${lang.themeFont}">
+        <include name="inter">./fonts/inter.xml</include>
         <include name="good timing">./fonts/good.xml</include>
         <include name="conthrax">./fonts/conthrax.xml</include>
         <include name="prime">./fonts/prime.xml</include>

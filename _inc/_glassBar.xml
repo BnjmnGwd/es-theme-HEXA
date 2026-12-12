@@ -22,18 +22,28 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>false</visible>
 		</text>
 
-		<!-- PANEL : turns to the colorset when it has the focus -->
+		<!-- PANEL -->
 		<image name="nowplayingGlass" extra="true">
 			<path>./glass/bar.png</path>
 			<pos>0.25 0.0037</pos>
 			<size>0.5 0.163</size>
 			<color>ffffff</color>
 			<zIndex>101</zIndex>
+		</image>
+
+		<!-- FOCUS : only an outline in the colorset appears around the panel -->
+		<image name="nowplayingRing" extra="true">
+			<path>./glass/barRing.png</path>
+			<pos>0.25 0.0037</pos>
+			<size>0.5 0.163</size>
+			<color>${overlay.colorset}</color>
+			<opacity>0</opacity>
+			<zIndex>102</zIndex>
 			<storyboard event="focus">
-				<animation property="color" from="ffffff" to="${overlay.colorset}" duration="200" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" duration="200" mode="easeOut"/>
 			</storyboard>
 			<storyboard event="unfocus">
-				<animation property="color" from="${overlay.colorset}" to="ffffff" duration="200" mode="easeOut"/>
+				<animation property="opacity" from="1" to="0" duration="200" mode="easeOut"/>
 			</storyboard>
 		</image>
 

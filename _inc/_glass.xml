@@ -36,7 +36,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
 			<origin>1 0.5</origin>
-			<pos>0.968 0.9725</pos>
+			<pos>0.968 0.9815</pos>
 			<zIndex>120</zIndex>
 		</text>
 
@@ -46,11 +46,11 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<helpsystem name="help">
 			<fontPath>./fonts/${font1}</fontPath>
-			<fontSize>0.0185</fontSize>
+			<fontSize>0.0175</fontSize>
 			<textColor>ffffff</textColor>
 			<iconColor>dfe8ff</iconColor>
 			<glowColor>00000000</glowColor>
-			<pos>0.03 0.9725</pos>
+			<pos>0.03 0.9815</pos>
 			<zIndex>120</zIndex>
 		</helpsystem>
 
@@ -100,9 +100,9 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</image>
 		<!-- FOOTER -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/footer.png</path>
-			<pos>0 0.913</pos>
-			<size>1 0.1185</size>
+			<path>./glass/footerS.png</path>
+			<pos>0 0.9315</pos>
+			<size>1 0.1</size>
 			<zIndex>110</zIndex>
 		</image>
 
@@ -126,7 +126,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<path>./glass/chip.png</path>
 			<pos>0.5 0.9125</pos>
 			<origin>0.5 0.5</origin>
-			<size>0.5 0.1111</size>
+			<size>0.3417 0.1111</size>
 			<zIndex>19</zIndex>
 		</image>
 
@@ -143,7 +143,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<glowColor>00000000</glowColor>
 			<pos>0.5 0.9125</pos>
 			<origin>0.5 0.5</origin>
-			<size>0.46 0.04</size>
+			<size>0.32 0.04</size>
 			<alignment>center</alignment>
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
@@ -164,8 +164,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<!-- slimmer footer so it clears the artwork above it -->
 		<image name="glassFooter" extra="true">
 			<path>./glass/footerS.png</path>
-			<pos>0 0.9176</pos>
-			<size>1 0.1093</size>
+			<pos>0 0.9315</pos>
+			<size>1 0.1</size>
 			<zIndex>110</zIndex>
 		</image>
 

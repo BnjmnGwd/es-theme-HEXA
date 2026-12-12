@@ -5590,4 +5590,7 @@ By Helmic
 		</image>
 	</view>
 
+	<!-- GLASS INTERFACE (overrides the classic look when the interface style is glass) -->
+	<include>./_inc/_glass.xml</include>
+
 </theme>

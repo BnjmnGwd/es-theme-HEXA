@@ -1,0 +1,255 @@
+<!--
+HEXA Theme for Retrobat 4+ / Batocera v32+
+By Helmic
+
+GLASS INTERFACE
+A calm, modern look made of translucent glass panels on a dark soft-glow background.
+The card art is untouched. Everything here only applies when the "interface style" option is "glass",
+and it only overrides or adds elements : the classic Hexa files are left as they were.
+The top band of the system view (the first 16% of the height) is kept free for the now playing bar.
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+	<!-- ================================ COMMON TO EVERY VIEW ================================ -->
+
+	<view name="system,basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
+
+		<!-- the classic overlay bars, glazing, shutter and scratches are not used -->
+		<image name="overlayUp,overlayDown,overlayGlass,shutter" extra="true">
+			<visible>false</visible>
+		</image>
+
+	</view>
+
+	<view name="screen" ifSubset="uiStyle:glass">
+
+		<image name="scratch,scanlines" extra="true">
+			<visible>false</visible>
+		</image>
+
+		<text name="clock">
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.024</fontSize>
+			<color>ffffffe0</color>
+			<glowColor>00000000</glowColor>
+			<pos>0.92 0.9605</pos>
+			<zIndex>120</zIndex>
+		</text>
+
+	</view>
+
+	<view name="screen,menu,system,basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
+
+		<helpsystem name="help">
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.0185</fontSize>
+			<textColor>ffffffd0</textColor>
+			<iconColor>${overlay.colorset}</iconColor>
+			<glowColor>00000000</glowColor>
+			<pos>0.03 0.9725</pos>
+			<zIndex>120</zIndex>
+		</helpsystem>
+
+	</view>
+
+	<!-- ================================ SYSTEM CAROUSEL ================================ -->
+
+	<view name="system" ifSubset="uiStyle:glass">
+
+		<!-- BACKGROUND : dark base + soft colorset glow -->
+		<image name="background" extra="true">
+			<path>./glass/bg.jpg</path>
+			<size>1 1</size>
+			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
+			<color>ffffff</color>
+			<colorEnd>ffffff</colorEnd>
+			<zIndex>0</zIndex>
+		</image>
+
+		<image name="backgroundMask,systemMask" extra="true">
+			<visible>false</visible>
+		</image>
+
+		<image name="glassGlow" extra="true">
+			<path>./glass/glow.png</path>
+			<size>1 1</size>
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<color>${overlay.colorset}</color>
+			<opacity>0.28</opacity>
+			<zIndex>1</zIndex>
+		</image>
+
+		<!-- the cards stay clear of the top band (room for a bigger now playing bar) -->
+		<carousel name="systemcarousel">
+			<pos>0 0.025</pos>
+			<size>1 1</size>
+			<logoSize>1 0.744</logoSize>
+		</carousel>
+
+		<!-- GLASS UNDER EACH CARD -->
+		<image name="glassHalo" extra="true">
+			<path>./glass/halo.png</path>
+			<pos>0.5 0.525</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.46 0.96</size>
+			<color>${overlay.colorset}</color>
+			<opacity>0.55</opacity>
+			<zIndex>3</zIndex>
+		</image>
+
+		<image name="glassSlabL" extra="true">
+			<path>./glass/slabS.png</path>
+			<pos>0.0208 0.162</pos>
+			<size>0.2917 0.725</size>
+			<zIndex>5</zIndex>
+		</image>
+		<image name="glassSlabC" extra="true">
+			<path>./glass/slabC.png</path>
+			<pos>0.3292 0.1315</pos>
+			<size>0.3417 0.787</size>
+			<zIndex>5</zIndex>
+		</image>
+		<image name="glassSlabR" extra="true">
+			<path>./glass/slabS.png</path>
+			<pos>0.6875 0.162</pos>
+			<size>0.2917 0.725</size>
+			<zIndex>5</zIndex>
+		</image>
+
+		<!-- FOOTER -->
+		<image name="glassFooter" extra="true">
+			<path>./glass/footer.png</path>
+			<pos>0 0.913</pos>
+			<size>1 0.1185</size>
+			<zIndex>110</zIndex>
+		</image>
+
+		<!-- the short description moves out of the top band -->
+		<text name="descriptionSystem" extra="true">
+			<pos>0.5 0.905</pos>
+			<size>0.6 0.02</size>
+			<color>ffffffa0</color>
+			<glowColor>00000000</glowColor>
+			<fontSize>0.0145</fontSize>
+		</text>
+
+		<text name="customNameBar,bindingBar01,bindingBar02,bindingBar03,bindingBar04,bindingBar05,bindingBar06,bindingBar07,bindingBar08" extra="true">
+			<fontPath>./fonts/${font1}</fontPath>
+			<color>ffffffb0</color>
+			<glowColor>00000000</glowColor>
+			<fontSize>0.0155</fontSize>
+		</text>
+
+		<!-- game count chip under the selected card -->
+		<image name="glassChip" extra="true">
+			<path>./glass/chip.png</path>
+			<pos>0.5 0.9125</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.1458 0.1111</size>
+			<zIndex>19</zIndex>
+		</image>
+
+		<!-- the built-in info line is replaced by the chip above -->
+		<text name="systemInfo">
+			<visible>false</visible>
+		</text>
+
+		<text name="glassCount" extra="true">
+			<text>{system:total} GAMES</text>
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>ffffffe6</color>
+			<glowColor>00000000</glowColor>
+			<pos>0.5 0.9125</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.14 0.04</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<zIndex>20</zIndex>
+		</text>
+
+		<image name="arrowL,arrowR" extra="true">
+			<path>./arrows/arrowW.png</path>
+			<color>ffffff90</color>
+			<maxSize>0.026 1</maxSize>
+		</image>
+
+	</view>
+
+
+	<!-- ================================ GAMELISTS ================================ -->
+
+	<view name="basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
+
+		<image name="backgroundGamelist" extra="true">
+			<path>./glass/bg.jpg</path>
+			<size>1 1</size>
+			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
+			<color>ffffff</color>
+			<colorEnd>ffffff</colorEnd>
+			<zIndex>0</zIndex>
+		</image>
+
+		<image name="backgroundMaskGamelist" extra="true">
+			<visible>false</visible>
+		</image>
+
+		<image name="glassGlow" extra="true">
+			<path>./glass/glow.png</path>
+			<size>1 1</size>
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<color>${overlay.colorset}</color>
+			<opacity>0.28</opacity>
+			<zIndex>1</zIndex>
+		</image>
+
+		<image name="glassFade" extra="true">
+			<path>./glass/fade.png</path>
+			<pos>0 1</pos>
+			<origin>0 1</origin>
+			<size>1 0.111</size>
+			<zIndex>9</zIndex>
+		</image>
+
+	</view>
+
+	<view name="detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
+
+		<!-- glass panel behind the game list -->
+		<image name="gamesZoneBack" extra="true">
+			<path>./glass/listPanel.png</path>
+			<origin>0 0</origin>
+			<pos>0.6094 0.0037</pos>
+			<size>0.3958 0.9685</size>
+			<color>ffffff</color>
+			<colorEnd>ffffff</colorEnd>
+			<tile>false</tile>
+			<saturation>1</saturation>
+			<storyboard></storyboard>
+		</image>
+
+	</view>
+
+	<view name="detailed" ifSubset="uiStyle:glass">
+
+		<textlist name="gamelist">
+			<origin>1 0</origin>
+			<pos>0.974 0.052</pos>
+			<size>0.3333 0.88</size>
+			<fontSize>0.024</fontSize>
+			<horizontalMargin>0.018</horizontalMargin>
+			<lines>14</lines>
+			<primaryColor>ffffffd0</primaryColor>
+			<secondaryColor>ffffffd0</secondaryColor>
+			<glowColor>00000000</glowColor>
+		</textlist>
+
+	</view>
+
+</theme>

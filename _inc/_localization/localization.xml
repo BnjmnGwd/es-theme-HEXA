@@ -32,6 +32,13 @@ By Helmic
         <lang.ymdt lang="fr">année-mois-jour</lang.ymdt>
         <lang.onlyYear lang="fr">juste l'année</lang.onlyYear>
 
+        <lang.uiStyle>interface • style</lang.uiStyle>
+        <lang.uiGlass>glass (calm and modern)</lang.uiGlass>
+        <lang.uiClassic>classic hexa</lang.uiClassic>
+        <lang.uiStyle lang="fr">interface • style</lang.uiStyle>
+        <lang.uiGlass lang="fr">verre (calme et moderne)</lang.uiGlass>
+        <lang.uiClassic lang="fr">hexa classique</lang.uiClassic>
+
         <lang.fullHexa>♠ hexa ♠ • experience</lang.fullHexa>
         <lang.fullHexa lang="fr">♠ hexa ♠ • expérience</lang.fullHexa>
 

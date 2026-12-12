@@ -14,9 +14,9 @@ By Helmic
     </subset>
 	
     <subset name="fullHexa" displayName="${lang.fullHexa}" >
+		<include name="yes" displayName="${lang.hexaYes}"/>
 		<include name="hexaPi" displayName="${lang.hexaPi}">./_hexaPi.xml</include>
         <include name="no" displayName="${lang.hexaNo}"/>
-		<include name="yes" displayName="${lang.hexaYes}"/>
     </subset>
 
     <subset name="regionChoice" displayName="${lang.regionChoice}" appliesTo="(individual option),system,basic,detailed,grid,gamecarousel">
@@ -40,6 +40,11 @@ By Helmic
         <include tinyScreen="true" name="54" displayName="${lang.54}"/>
 		<include tinyScreen="true" name="169" displayName="${lang.169}"/>
    </subset>
+
+    <subset name="uiStyle" displayName="${lang.uiStyle}">
+        <include name="glass" displayName="${lang.uiGlass}"/>
+        <include name="classic" displayName="${lang.uiClassic}"/>
+    </subset>
 
     <subset name="-" displayName="                                                                                                                                                                                                                                                            ">
 		<include name="                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "/>
@@ -111,8 +116,8 @@ By Helmic
     </subset>
  
 	<subset name="overlayAnime" displayName="${lowSpecsPi}${lang.overlayAnime}">
-		<include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
+		<include name="yes" displayName="${lang.yes}"/>
     </subset>
 
     <subset name="--" displayName="                                                                                                                                                                                                                                                            ">
@@ -120,8 +125,8 @@ By Helmic
     </subset>
 
 	<subset name="transition" displayName="${lowSpecs}${lowSpecsPi}${lang.transition}">
-		<include name="yes" displayName="${lang.yes}"/>
 		<include name="no" displayName="${lang.no}"/>
+		<include name="yes" displayName="${lang.yes}"/>
 	</subset>
 
 	<subset name="transitionWallpaper" displayName="${lowSpecs}${lowSpecsPi}${lang.transitionWallpaper}" ifSubset="transition:yes">
@@ -699,21 +704,21 @@ By Helmic
     </subset>
 
 	<subset name="ratingColor" displayName="${lang.ratingColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
 		<include name="colorWhite" displayName="${lang.colorWhite}"/>
-		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 	</subset>
 
 	<subset name="gamebindsColor" displayName="${lang.gamebindsColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
 		<include name="colorWhite" displayName="${lang.colorWhite}"/>
-		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 	</subset>
 
 	<subset name="gameHeadColor" displayName="${lang.gameHeadColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
 		<include name="colorWhite" displayName="${lang.colorWhite}"/>
-		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 	</subset>
 
 	<subset name="systemNameColor" displayName="${lang.systemNameColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
@@ -723,9 +728,9 @@ By Helmic
 	</subset>
 
 	<subset name="releaseColor" displayName="${lang.releaseColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
 		<include name="colorWhite" displayName="${lang.colorWhite}"/>
-		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 	</subset>
 
     <subset name="dateFormat" displayName="${lang.dateFormat}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">

@@ -710,21 +710,21 @@ By Helmic
     </subset>
 
 	<subset name="ratingColor" displayName="${lang.ratingColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
-		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 	</subset>
 
 	<subset name="gamebindsColor" displayName="${lang.gamebindsColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
-		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 	</subset>
 
 	<subset name="gameHeadColor" displayName="${lang.gameHeadColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
-		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 	</subset>
 
 	<subset name="systemNameColor" displayName="${lang.systemNameColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
@@ -734,9 +734,9 @@ By Helmic
 	</subset>
 
 	<subset name="releaseColor" displayName="${lang.releaseColor}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">
+		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 		<include name="colorsetAdaptive" displayName="${lang.colorsetAdaptive}"/>
 		<include name="colorYellow" displayName="${lang.colorYelllow}"/>
-		<include name="colorWhite" displayName="${lang.colorWhite}"/>
 	</subset>
 
     <subset name="dateFormat" displayName="${lang.dateFormat}" appliesTo="(game infos),system,basic,detailed,grid,gamecarousel">

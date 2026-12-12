@@ -48,7 +48,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.0185</fontSize>
 			<textColor>ffffff</textColor>
-			<iconColor>${overlay.colorset}</iconColor>
+			<iconColor>dfe8ff</iconColor>
 			<glowColor>00000000</glowColor>
 			<pos>0.03 0.9725</pos>
 			<zIndex>120</zIndex>
@@ -80,7 +80,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.5</opacity>
+			<opacity>0.7</opacity>
 			<zIndex>1</zIndex>
 		</image>
 
@@ -180,7 +180,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.5</opacity>
+			<opacity>0.7</opacity>
 			<zIndex>1</zIndex>
 		</image>
 
@@ -225,7 +225,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<glowColor>00000000</glowColor>
 			<forceUppercase>false</forceUppercase>
 			<selectorImagePath>./glass/selector.png</selectorImagePath>
-			<selectorColor>${overlay.colorset}d0</selectorColor>
+			<selectorColor>${overlay.colorset}80</selectorColor>
 			<selectedColor>ffffff</selectedColor>
 		</textlist>
 

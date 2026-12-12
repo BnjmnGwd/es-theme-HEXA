@@ -126,7 +126,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<path>./glass/chip.png</path>
 			<pos>0.5 0.9125</pos>
 			<origin>0.5 0.5</origin>
-			<size>0.1458 0.1111</size>
+			<size>0.5 0.1111</size>
 			<zIndex>19</zIndex>
 		</image>
 
@@ -136,14 +136,14 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</text>
 
 		<text name="glassCount" extra="true">
-			<text>{system:total} games</text>
+			<text>{system:fullName}  ·  {system:total} games</text>
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.0185</fontSize>
 			<color>ffffffe6</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.5 0.9125</pos>
 			<origin>0.5 0.5</origin>
-			<size>0.14 0.04</size>
+			<size>0.46 0.04</size>
 			<alignment>center</alignment>
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
@@ -161,10 +161,11 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	<view name="basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
 
+		<!-- slimmer footer so it clears the artwork above it -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/footer.png</path>
-			<pos>0 0.913</pos>
-			<size>1 0.1185</size>
+			<path>./glass/footerS.png</path>
+			<pos>0 0.9176</pos>
+			<size>1 0.1093</size>
 			<zIndex>110</zIndex>
 		</image>
 
@@ -255,15 +256,17 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<menuText name="menutext">
 			<color>e6e8f2</color>
-			<selectorColor>${overlay.colorset}38</selectorColor>
+			<selectorColor>${overlay.colorset}44</selectorColor>
 			<selectedColor>ffffff</selectedColor>
 			<separatorColor>ffffff14</separatorColor>
 		</menuText>
 
 		<menuGroup name="menugroup">
-			<color>ffffff</color>
-			<backgroundColor>ffffff12</backgroundColor>
-			<separatorColor>00000000</separatorColor>
+			<color>c9d8f5</color>
+			<backgroundColor>00000000</backgroundColor>
+			<separatorColor>ffffff26</separatorColor>
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.022</fontSize>
 		</menuGroup>
 
 	</view>

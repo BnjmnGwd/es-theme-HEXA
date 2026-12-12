@@ -1,0 +1,126 @@
+<!--
+HEXA Theme for Retrobat 4+ / Batocera v32+
+By Helmic
+
+GLASS NOW PLAYING BAR (ESPro)
+Restyles the now playing bar for the glass interface: a larger glass panel in the free band at the top
+of the system view, with the cover, title, artist, play state and progress. It only overrides the bar
+elements of _nowplaying.xml, so it is included after it. 16:9 layout.
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+	<view name="system" ifSubset="uiStyle:glass,nowPlayingBar:on">
+
+		<!-- the plain strip and the one line text are replaced -->
+		<rectangle name="nowplayingStrip" extra="true">
+			<visible>false</visible>
+		</rectangle>
+		<text name="nowplayingText" extra="true">
+			<visible>false</visible>
+		</text>
+
+		<!-- PANEL : turns to the colorset when it has the focus -->
+		<image name="nowplayingGlass" extra="true">
+			<path>./glass/bar.png</path>
+			<pos>0.25 0.0037</pos>
+			<size>0.5 0.163</size>
+			<color>ffffff</color>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="color" from="ffffff" to="${overlay.colorset}" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="color" from="${overlay.colorset}" to="ffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+
+		<!-- COVER -->
+		<image name="nowplayingCover" extra="true">
+			<pos>0.2771 0.0519</pos>
+			<origin>0 0</origin>
+			<maxSize>0.0375 0.0667</maxSize>
+			<roundCorners>0.12</roundCorners>
+			<zIndex>103</zIndex>
+		</image>
+
+		<image name="nowplayingNote" extra="true">
+			<pos>0.2958 0.0852</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0185 0.033</maxSize>
+			<color>ffffff</color>
+			<zIndex>103</zIndex>
+		</image>
+
+		<!-- TITLE AND ARTIST -->
+		<text name="nowplayingTitle" extra="true">
+			<text>{music:title}</text>
+			<visible>{music:active}</visible>
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.0215</fontSize>
+			<pos>0.3229 0.0537</pos>
+			<size>0.3417 0.03</size>
+			<origin>0 0</origin>
+			<color>ffffff</color>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<singleLineScroll>true</singleLineScroll>
+			<zIndex>103</zIndex>
+		</text>
+
+		<text name="nowplayingArtist" extra="true">
+			<text>{music:artist}</text>
+			<visible>{music:active}</visible>
+			<fontPath>./fonts/${font2}</fontPath>
+			<fontSize>0.0165</fontSize>
+			<pos>0.3229 0.0815</pos>
+			<size>0.3417 0.022</size>
+			<origin>0 0</origin>
+			<color>ffffffc0</color>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<singleLineScroll>true</singleLineScroll>
+			<zIndex>103</zIndex>
+		</text>
+
+		<text name="nowplayingIdle" extra="true">
+			<pos>0.3229 0.0852</pos>
+			<size>0.3417 0.03</size>
+			<origin>0 0.5</origin>
+			<fontSize>0.0185</fontSize>
+			<color>ffffffc0</color>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>103</zIndex>
+		</text>
+
+		<!-- PLAY STATE -->
+		<image name="nowplayingPlaying,nowplayingPaused" extra="true">
+			<pos>0.7125 0.0852</pos>
+			<origin>1 0.5</origin>
+			<maxSize>0.0135 0.024</maxSize>
+			<color>ffffff</color>
+			<zIndex>103</zIndex>
+		</image>
+
+		<!-- PROGRESS -->
+		<rectangle name="nowplayingProgressTrack" extra="true">
+			<pos>0.3229 0.1093</pos>
+			<size>0.3917 0.0037</size>
+			<color>ffffff38</color>
+			<zIndex>103</zIndex>
+		</rectangle>
+		<rectangle name="nowplayingProgress" extra="true">
+			<pos>0.3229 0.1093</pos>
+			<size>0.3917 0.0037</size>
+			<w>0.3917 * {music:progress}</w>
+			<color>ffffff</color>
+			<zIndex>104</zIndex>
+		</rectangle>
+
+	</view>
+
+</theme>

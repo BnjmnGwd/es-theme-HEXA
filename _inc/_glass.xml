@@ -33,7 +33,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="clock">
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.024</fontSize>
-			<color>ffffffe0</color>
+			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.92 0.9605</pos>
 			<zIndex>120</zIndex>
@@ -46,7 +46,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<helpsystem name="help">
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.0185</fontSize>
-			<textColor>ffffffd0</textColor>
+			<textColor>ffffff</textColor>
 			<iconColor>${overlay.colorset}</iconColor>
 			<glowColor>00000000</glowColor>
 			<pos>0.03 0.9725</pos>
@@ -79,7 +79,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.28</opacity>
+			<opacity>0.5</opacity>
 			<zIndex>1</zIndex>
 		</image>
 
@@ -90,36 +90,13 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<logoSize>1 0.744</logoSize>
 		</carousel>
 
-		<!-- GLASS UNDER EACH CARD -->
-		<image name="glassHalo" extra="true">
-			<path>./glass/halo.png</path>
-			<pos>0.5 0.525</pos>
-			<origin>0.5 0.5</origin>
-			<size>0.46 0.96</size>
-			<color>${overlay.colorset}</color>
-			<opacity>0.55</opacity>
-			<zIndex>3</zIndex>
-		</image>
-
-		<image name="glassSlabL" extra="true">
-			<path>./glass/slabS.png</path>
-			<pos>0.0208 0.162</pos>
-			<size>0.2917 0.725</size>
-			<zIndex>5</zIndex>
-		</image>
+		<!-- GLASS UNDER THE SELECTED CARD -->
 		<image name="glassSlabC" extra="true">
 			<path>./glass/slabC.png</path>
 			<pos>0.3292 0.1315</pos>
 			<size>0.3417 0.787</size>
 			<zIndex>5</zIndex>
 		</image>
-		<image name="glassSlabR" extra="true">
-			<path>./glass/slabS.png</path>
-			<pos>0.6875 0.162</pos>
-			<size>0.2917 0.725</size>
-			<zIndex>5</zIndex>
-		</image>
-
 		<!-- FOOTER -->
 		<image name="glassFooter" extra="true">
 			<path>./glass/footer.png</path>
@@ -138,12 +115,9 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<forceUppercase>false</forceUppercase>
 		</text>
 
+		<!-- minimal : the rotating info line at the top is not shown -->
 		<text name="customNameBar,bindingBar01,bindingBar02,bindingBar03,bindingBar04,bindingBar05,bindingBar06,bindingBar07,bindingBar08" extra="true">
-			<fontPath>./fonts/${font1}</fontPath>
-			<color>ffffffb0</color>
-			<glowColor>00000000</glowColor>
-			<fontSize>0.0155</fontSize>
-			<forceUppercase>false</forceUppercase>
+			<visible>false</visible>
 		</text>
 
 		<!-- game count chip under the selected card -->
@@ -176,9 +150,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</text>
 
 		<image name="arrowL,arrowR" extra="true">
-			<path>./arrows/arrowW.png</path>
-			<color>ffffff90</color>
-			<maxSize>0.026 1</maxSize>
+			<visible>false</visible>
 		</image>
 
 	</view>
@@ -207,7 +179,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.28</opacity>
+			<opacity>0.5</opacity>
 			<zIndex>1</zIndex>
 		</image>
 
@@ -247,8 +219,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<fontSize>0.024</fontSize>
 			<horizontalMargin>0.018</horizontalMargin>
 			<lines>14</lines>
-			<primaryColor>ffffffd0</primaryColor>
-			<secondaryColor>ffffffd0</secondaryColor>
+			<primaryColor>ffffffe6</primaryColor>
+			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>
 			<forceUppercase>false</forceUppercase>
 			<selectorImagePath>./glass/selector.png</selectorImagePath>
@@ -259,6 +231,19 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="md_name,md_description,systemFullNameRandomVideo">
 			<forceUppercase>false</forceUppercase>
 		</text>
+
+	</view>
+
+
+	<!-- ================================ MENUS ================================ -->
+
+	<view name="menu" ifSubset="uiStyle:glass">
+
+		<menuBackground name="menubg">
+			<path>./glass/menubg.png</path>
+			<color>ffffffff</color>
+			<cornerSize>21 21</cornerSize>
+		</menuBackground>
 
 	</view>
 

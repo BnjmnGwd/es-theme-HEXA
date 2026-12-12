@@ -752,6 +752,18 @@ By Helmic
 		<lang.54>5/4</lang.54>
 		<lang.43>4/3</lang.43>
 
+		<!--now playing bar-->
+		<lang.nowPlayingBar>now playing bar • above the systems</lang.nowPlayingBar>
+		<lang.nowPlayingBar lang="fr">barre de lecture • au-dessus des systèmes</lang.nowPlayingBar>
+		<lang.nowPlayingOn>on</lang.nowPlayingOn>
+		<lang.nowPlayingOn lang="fr">activée</lang.nowPlayingOn>
+		<lang.nowPlayingOff>off</lang.nowPlayingOff>
+		<lang.nowPlayingOff lang="fr">désactivée</lang.nowPlayingOff>
+		<lang.nowPlayingIdle>nothing playing • press up</lang.nowPlayingIdle>
+		<lang.nowPlayingIdle lang="fr">aucune lecture • appuyez sur haut</lang.nowPlayingIdle>
+		<lang.nowPlayingPick>press a to pick a playlist</lang.nowPlayingPick>
+		<lang.nowPlayingPick lang="fr">appuyez sur a pour choisir une playlist</lang.nowPlayingPick>
+
 		<!--static tiles-->
 		<lang.staticTiles>carousel • immobilize inactive plates</lang.staticTiles>
 		<lang.staticTiles lang="fr">carrousel • immobiliser les plaques non actives</lang.staticTiles>

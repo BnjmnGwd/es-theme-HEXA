@@ -269,7 +269,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>
 			<forceUppercase>false</forceUppercase>
-			<selectorImagePath>./glass/selector.png</selectorImagePath>
+			<selectorImagePath>./glass/selectorB.png</selectorImagePath>
 			<selectorColor>ffffffff</selectorColor>
 			<selectedColor>ffffff</selectedColor>
 			<extraTextColor>c4d3f5b0</extraTextColor>

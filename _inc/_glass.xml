@@ -245,26 +245,60 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	<view name="basic" ifSubset="uiStyle:glass">
 
+		<!-- the system card on a glass slab, like the home screen -->
+		<image name="glassSlabB" extra="true">
+			<path>./glass/slabB.png</path>
+			<origin>0 0</origin>
+			<pos>0.0417 0.0944</pos>
+			<size>0.3417 0.787</size>
+			<zIndex>11</zIndex>
+		</image>
+
+		<image name="glassCard" extra="true">
+			<path>./../default/color${res}.png</path>
+			<path>./../${system.theme}/color${res}.png</path>
+			<linearSmooth>true</linearSmooth>
+			<origin>0.5 0.5</origin>
+			<pos>0.2125 0.488</pos>
+			<maxSize>0.25 0.67</maxSize>
+			<saturation>1.1</saturation>
+			<zIndex>12</zIndex>
+		</image>
+
 		<!-- glass panel behind the plain list -->
 		<image name="gamesZoneBack" extra="true">
 			<path>./glass/listPanelB.png</path>
 			<origin>0 0</origin>
-			<pos>0.21875 0.0037</pos>
-			<size>0.5625 0.9685</size>
+			<pos>0.375 0.0037</pos>
+			<size>0.5833 0.9685</size>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<zIndex>12</zIndex>
 		</image>
 
+		<text name="glassHeadName" extra="true">
+			<text>${system.fullName}</text>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
+			<fontSize>0.0215</fontSize>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.4167 0.0778</pos>
+			<size>0.3 0.05</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>14</zIndex>
+		</text>
+
 		<textlist name="gamelist">
 			<origin>0.5 0</origin>
-			<pos>0.5 0.052</pos>
-			<size>0.5 0.88</size>
+			<pos>0.6667 0.1185</pos>
+			<size>0.5208 0.7944</size>
 			<fontPath>./fonts/Inter-Medium.otf</fontPath>
 			<fontSize>0.024</fontSize>
 			<alignment>left</alignment>
 			<horizontalMargin>0.018</horizontalMargin>
-			<lines>14</lines>
+			<lines>13</lines>
 			<primaryColor>ffffffe6</primaryColor>
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>
@@ -277,11 +311,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</textlist>
 
 		<text name="basicBar" extra="true">
-			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
-			<fontSize>0.02</fontSize>
-			<color>ffffffd0</color>
-			<glowColor>00000000</glowColor>
-			<forceUppercase>false</forceUppercase>
+			<visible>false</visible>
 		</text>
 
 	</view>
@@ -294,13 +324,41 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="logoContainer" extra="true"><offsetY>-0.022</offsetY></text>
 		<image name="logo"><offsetY>-0.022</offsetY></image>
 
+		<text name="glassHeadName" extra="true">
+			<text>${system.fullName}</text>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
+			<fontSize>0.0215</fontSize>
+			<color>ffffff</color>
+			<origin>0 0.5</origin>
+			<pos>0.651 0.0778</pos>
+			<size>0.17 0.05</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>14</zIndex>
+		</text>
+
+		<text name="glassHeadCount" extra="true">
+			<text>{game:system:total} games</text>
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
+			<fontSize>0.0185</fontSize>
+			<color>c4d3f5d0</color>
+			<origin>1 0.5</origin>
+			<pos>0.9635 0.0778</pos>
+			<size>0.13 0.05</size>
+			<alignment>right</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>14</zIndex>
+		</text>
+
 		<textlist name="gamelist">
 			<origin>1 0</origin>
-			<pos>0.974 0.052</pos>
-			<size>0.3333 0.88</size>
+			<pos>0.974 0.1185</pos>
+			<size>0.3333 0.7944</size>
 			<fontSize>0.024</fontSize>
 			<horizontalMargin>0.018</horizontalMargin>
-			<lines>14</lines>
+			<lines>13</lines>
 			<primaryColor>ffffffe6</primaryColor>
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>

@@ -98,7 +98,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<color>{global:timeScene} == "night" ? "ffffffc0" : "1b2540c0"</color>
 			<forceUppercase>false</forceUppercase>
 			<zIndex>103</zIndex>
-	<!-- focus brightens it with opacity, so the ink colour of the scene stays -->
+			<!-- focus brightens it with opacity, so the ink colour of the scene stays -->
 			<opacity>0.75</opacity>
 			<storyboard event="focus">
 				<animation property="opacity" from="0.75" to="1" duration="200" mode="easeOut"/>

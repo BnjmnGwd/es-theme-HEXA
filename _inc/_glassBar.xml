@@ -130,7 +130,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		     Left and right move along the row once up has focused it. -->
 
 		<image name="widgetfreeviewGlass" extra="true">
-			<path>./glass/btnFreeview.png</path>
+			<path>./glass/tod/{global:timeScene}/btn.png</path>
 			<pos>0.13125 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -162,7 +162,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetbatohotGlass" extra="true">
-			<path>./glass/btnBatohot.png</path>
+			<path>./glass/tod/{global:timeScene}/btn.png</path>
 			<pos>0.19167 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -194,7 +194,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetartGlass" extra="true">
-			<path>./glass/btnArt.png</path>
+			<path>./glass/tod/{global:timeScene}/btn.png</path>
 			<pos>0.71667 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -226,7 +226,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetpowerGlass" extra="true">
-			<path>./glass/btnPower.png</path>
+			<path>./glass/tod/{global:timeScene}/btn.png</path>
 			<pos>0.775 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -257,10 +257,10 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			</storyboard>
 		</image>
 
-		<!-- FULL SCREEN ALBUM ART : its backdrop, a blurred and tinted copy of the home background.
+		<!-- FULL SCREEN ALBUM ART : its backdrop, a blurred and tinted copy of the home background of the current time of day.
 		     Not an extra : the system view doesn't draw it, the album art screen does. -->
 		<image name="albumartBackground">
-			<path>./glass/bgArt.jpg</path>
+			<path>./glass/tod/{global:timeScene}/art.jpg</path>
 			<color>ffffff</color>
 		</image>
 

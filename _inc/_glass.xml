@@ -31,7 +31,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</image>
 
 		<text name="clock">
-			<fontPath>./fonts/${font1}</fontPath>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0185</fontSize>
 			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
@@ -45,7 +45,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="screen,menu,system,basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
 
 		<helpsystem name="help">
-			<fontPath>./fonts/${font1}</fontPath>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0175</fontSize>
 			<textColor>ffffff</textColor>
 			<iconColor>dfe8ff</iconColor>
@@ -88,6 +88,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<image name="logo">
 			<storyboard event="activate">
 				<animation property="scale" from="0.96" to="1" duration="180" mode="easeOut"/>
+				<animation property="opacity" from="1" to="1" duration="1" mode="Linear"/>
+				<animation property="saturation" from="0" to="1.1" duration="1" mode="Linear"/>
 			</storyboard>
 		</image>
 
@@ -137,6 +139,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<zIndex>19</zIndex>
 		</image>
 
+		<text name="systemNameCarousel" extra="true">
+			<visible>false</visible>
+		</text>
+
 		<!-- the built-in info line is replaced by the chip above -->
 		<text name="systemInfo">
 			<visible>false</visible>
@@ -144,7 +150,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<text name="glassCount" extra="true">
 			<text>{system:fullName}  ·  {system:total} games</text>
-			<fontPath>./fonts/${font1}</fontPath>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0185</fontSize>
 			<color>ffffffe6</color>
 			<glowColor>00000000</glowColor>
@@ -282,7 +288,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>c9d8f5</color>
 			<backgroundColor>00000000</backgroundColor>
 			<separatorColor>ffffff26</separatorColor>
-			<fontPath>./fonts/${font1}</fontPath>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.022</fontSize>
 		</menuGroup>
 

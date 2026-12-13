@@ -268,22 +268,52 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<menuBackground name="menubg">
 			<path>./glass/menubg.png</path>
 			<color>ffffffff</color>
-			<cornerSize>21 21</cornerSize>
+			<cornerSize>48 48</cornerSize>
+			<width>0.5</width>
+			<maxHeight>0.84</maxHeight>
 		</menuBackground>
 
-		<menuText name="menutext">
-			<color>e6e8f2</color>
-			<selectorColor>${overlay.colorset}44</selectorColor>
-			<selectedColor>ffffff</selectedColor>
-			<separatorColor>ffffff14</separatorColor>
+		<menuText name="menutitle">
+			<fontSize>0.034</fontSize>
+			<color>ffffff</color>
+			<uppercase>false</uppercase>
 		</menuText>
 
+		<menuText name="menufooter">
+			<fontSize>0.018</fontSize>
+			<color>c9d3ea</color>
+		</menuText>
+
+		<menuText name="menutext">
+			<fontSize>0.0195</fontSize>
+			<color>e9ecf6</color>
+			<uppercase>false</uppercase>
+			<rowPadding>0.0105</rowPadding>
+			<selectorImage>./glass/menusel.png</selectorImage>
+			<selectorCornerSize>22 22</selectorCornerSize>
+			<selectorInset>0.0035</selectorInset>
+			<selectorColor>ffffffff</selectorColor>
+			<selectedColor>ffffff</selectedColor>
+			<separatorColor>00000000</separatorColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<fontSize>0.016</fontSize>
+			<color>b4c0dc</color>
+		</menuTextSmall>
+
+		<menuButton name="menubutton">
+			<path>./glass/menubtn.png</path>
+			<filledPath>./glass/menusel.png</filledPath>
+			<cornerSize>22 22</cornerSize>
+		</menuButton>
+
 		<menuGroup name="menugroup">
-			<color>c9d8f5</color>
+			<color>a9bbdf</color>
 			<backgroundColor>00000000</backgroundColor>
-			<separatorColor>ffffff26</separatorColor>
+			<separatorColor>ffffff1a</separatorColor>
 			<fontPath>./fonts/${font1}</fontPath>
-			<fontSize>0.022</fontSize>
+			<fontSize>0.0175</fontSize>
 		</menuGroup>
 
 	</view>

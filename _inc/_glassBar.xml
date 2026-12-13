@@ -4,7 +4,8 @@ By Helmic
 
 GLASS NOW PLAYING BAR (ESPro)
 Restyles the now playing bar for the glass interface: a larger glass panel in the free band at the top
-of the system view, with the cover, title, artist, play state and progress. It only overrides the bar
+of the system view, with the cover, title, artist, play state and progress, and the glass widget
+buttons on both sides of it. It only overrides the bar
 elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 -->
 
@@ -122,6 +123,146 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<color>ffffff</color>
 			<zIndex>104</zIndex>
 		</rectangle>
+
+		<!-- WIDGET BUTTONS : two glass buttons on each side of the bar, in the same row.
+		     EmulationStation treats the extras named "widget<id>..." as one button each and orders the row by position :
+		     freeview and batohot (placeholders for now), art (full screen album art), power (the quit menu).
+		     Left and right move along the row once up has focused it. -->
+
+		<image name="widgetfreeviewGlass" extra="true">
+			<path>./glass/btnFreeview.png</path>
+			<pos>0.13125 0.0037</pos>
+			<size>0.09167 0.163</size>
+			<color>ffffff</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="widgetfreeviewIcon" extra="true">
+			<path>./nowplaying/tv.svg</path>
+			<pos>0.17708 0.0852</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0229 0.0407</maxSize>
+			<color>ffffffc8</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffc8" to="ffffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffff" to="ffffffc8" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+
+		<image name="widgetbatohotGlass" extra="true">
+			<path>./glass/btnBatohot.png</path>
+			<pos>0.19167 0.0037</pos>
+			<size>0.09167 0.163</size>
+			<color>ffffff</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="widgetbatohotIcon" extra="true">
+			<path>./nowplaying/sliders.svg</path>
+			<pos>0.2375 0.0852</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0229 0.0407</maxSize>
+			<color>ffffffc8</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffc8" to="ffffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffff" to="ffffffc8" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+
+		<image name="widgetartGlass" extra="true">
+			<path>./glass/btnArt.png</path>
+			<pos>0.71667 0.0037</pos>
+			<size>0.09167 0.163</size>
+			<color>ffffff</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="widgetartIcon" extra="true">
+			<path>./nowplaying/albumart.svg</path>
+			<pos>0.7625 0.0852</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0229 0.0407</maxSize>
+			<color>ffffffc8</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffc8" to="ffffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffff" to="ffffffc8" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+
+		<image name="widgetpowerGlass" extra="true">
+			<path>./glass/btnPower.png</path>
+			<pos>0.775 0.0037</pos>
+			<size>0.09167 0.163</size>
+			<color>ffffff</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+		<image name="widgetpowerIcon" extra="true">
+			<path>./nowplaying/power.svg</path>
+			<pos>0.82083 0.0852</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0229 0.0407</maxSize>
+			<color>ffffffc8</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffc8" to="ffffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+				<animation property="color" from="ffffffff" to="ffffffc8" duration="200" mode="easeOut"/>
+			</storyboard>
+		</image>
+
+		<!-- FULL SCREEN ALBUM ART : its backdrop, a blurred and tinted copy of the home background.
+		     Not an extra : the system view doesn't draw it, the album art screen does. -->
+		<image name="albumartBackground">
+			<path>./glass/bgArt.jpg</path>
+			<color>ffffff</color>
+		</image>
 
 	</view>
 

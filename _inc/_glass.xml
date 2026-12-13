@@ -80,7 +80,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.4</opacity>
+			<opacity>0</opacity>
 			<zIndex>1</zIndex>
 		</image>
 
@@ -199,7 +199,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>
 			<color>${overlay.colorset}</color>
-			<opacity>0.4</opacity>
+			<opacity>0</opacity>
 			<zIndex>1</zIndex>
 		</image>
 

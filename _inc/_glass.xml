@@ -84,6 +84,13 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<zIndex>1</zIndex>
 		</image>
 
+		<!-- selected card stays put in its glass panel: no hop, no shrink to the corner -->
+		<image name="logo">
+			<storyboard event="activate">
+				<animation property="scale" from="0.96" to="1" duration="180" mode="easeOut"/>
+			</storyboard>
+		</image>
+
 		<!-- the cards stay clear of the top band (room for a bigger now playing bar) -->
 		<carousel name="systemcarousel">
 			<pos>0 0.025</pos>

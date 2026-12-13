@@ -170,7 +170,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- slimmer footer so it clears the artwork above it -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/footerS.png</path>
+			<path>./glass/footerL.png</path>
 			<pos>0 0.9315</pos>
 			<size>1 0.1</size>
 			<zIndex>110</zIndex>

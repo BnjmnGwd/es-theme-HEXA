@@ -24,7 +24,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 
 		<!-- PANEL -->
 		<image name="nowplayingGlass" extra="true">
-			<path>./glass/bar.png</path>
+			<path>./glass/tod/{global:timeScene}/bar.png</path>
 			<pos>0.25 0.0037</pos>
 			<size>0.5 0.163</size>
 			<color>ffffff</color>

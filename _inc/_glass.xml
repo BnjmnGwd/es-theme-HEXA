@@ -63,6 +63,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<!-- BACKGROUND : dark base + soft colorset glow -->
 		<image name="background" extra="true">
 			<path>./glass/bg.jpg</path>
+			<tile>false</tile>
 			<size>1 1</size>
 			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
 			<color>ffffff</color>
@@ -90,6 +91,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 				<animation property="scale" from="0.96" to="1" duration="180" mode="easeOut"/>
 				<animation property="opacity" from="1" to="1" duration="1" mode="Linear"/>
 				<animation property="saturation" from="0" to="1.1" duration="1" mode="Linear"/>
+				<animation property="color" from="ffffff" to="ffffff" duration="1" mode="Linear"/>
 			</storyboard>
 		</image>
 
@@ -184,11 +186,16 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<image name="backgroundGamelist" extra="true">
 			<path>./glass/bgBlur.jpg</path>
+			<tile>false</tile>
 			<size>1 1</size>
 			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<zIndex>0</zIndex>
+		</image>
+
+		<image name="transitionBack" extra="true">
+			<tile>false</tile>
 		</image>
 
 		<image name="gamelistMask,basicMask,libraryMask" extra="true">
@@ -236,6 +243,49 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	</view>
 
+	<view name="basic" ifSubset="uiStyle:glass">
+
+		<!-- glass panel behind the plain list -->
+		<image name="gamesZoneBack" extra="true">
+			<path>./glass/listPanelB.png</path>
+			<origin>0 0</origin>
+			<pos>0.21875 0.0037</pos>
+			<size>0.5625 0.9685</size>
+			<color>ffffff</color>
+			<colorEnd>ffffff</colorEnd>
+			<zIndex>12</zIndex>
+		</image>
+
+		<textlist name="gamelist">
+			<origin>0.5 0</origin>
+			<pos>0.5 0.052</pos>
+			<size>0.5 0.88</size>
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
+			<fontSize>0.024</fontSize>
+			<alignment>left</alignment>
+			<horizontalMargin>0.018</horizontalMargin>
+			<lines>14</lines>
+			<primaryColor>ffffffe6</primaryColor>
+			<secondaryColor>ffffffe6</secondaryColor>
+			<glowColor>00000000</glowColor>
+			<forceUppercase>false</forceUppercase>
+			<selectorImagePath>./glass/selector.png</selectorImagePath>
+			<selectorColor>ffffffff</selectorColor>
+			<selectedColor>ffffff</selectedColor>
+			<extraTextColor>c4d3f5b0</extraTextColor>
+			<extraTextSelectedColor>ffffffd0</extraTextSelectedColor>
+		</textlist>
+
+		<text name="basicBar" extra="true">
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
+			<fontSize>0.02</fontSize>
+			<color>ffffffd0</color>
+			<glowColor>00000000</glowColor>
+			<forceUppercase>false</forceUppercase>
+		</text>
+
+	</view>
+
 	<view name="detailed" ifSubset="uiStyle:glass">
 
 		<!-- TV group raised so the footer clears it -->
@@ -255,14 +305,26 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>
 			<forceUppercase>false</forceUppercase>
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
 			<selectorImagePath>./glass/selector.png</selectorImagePath>
-			<selectorColor>${overlay.colorset}80</selectorColor>
+			<selectorColor>ffffffff</selectorColor>
 			<selectedColor>ffffff</selectedColor>
+			<extraTextColor>c4d3f5b0</extraTextColor>
+			<extraTextSelectedColor>ffffffd0</extraTextSelectedColor>
 		</textlist>
 
 		<text name="md_name,md_description,systemFullNameRandomVideo">
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<forceUppercase>false</forceUppercase>
 		</text>
+
+		<text name="md_genre,md_developer,md_publisher,md_players,md_playcount,md_gametime,md_lbl_developer,md_lbl_publisher,md_lbl_playcount,md_lbl_gametime,md_lbl_lastplayed,md_lbl_releasedate,md_lbl_genre,md_lbl_players">
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
+		</text>
+
+		<datetime name="md_releasedate,md_lastplayed">
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
+		</datetime>
 
 	</view>
 

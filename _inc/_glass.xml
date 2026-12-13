@@ -270,7 +270,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffffff</color>
 			<cornerSize>48 48</cornerSize>
 			<width>0.5</width>
-			<maxHeight>0.7</maxHeight>
+			<maxHeight>0.78</maxHeight>
+			<contentPadding>0.026</contentPadding>
 			<menuShader>
 				<path>:/shaders/blur.glsl</path>
 				<blur>12</blur>
@@ -292,7 +293,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<fontSize>0.0195</fontSize>
 			<color>e9ecf6</color>
 			<uppercase>false</uppercase>
-			<rowPadding>0.0105</rowPadding>
+			<rowPadding>0.0085</rowPadding>
 			<selectorImage>./glass/menusel.png</selectorImage>
 			<selectorCornerSize>22 22</selectorCornerSize>
 			<selectorInset>0.0035</selectorInset>

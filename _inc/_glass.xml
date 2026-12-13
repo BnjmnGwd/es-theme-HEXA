@@ -62,7 +62,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- BACKGROUND : dark base + soft colorset glow -->
 		<image name="background" extra="true">
-			<path>./glass/bg.jpg</path>
+			<path>./glass/tod/{global:timeScene}.jpg</path>
 			<tile>false</tile>
 			<size>1 1</size>
 			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
@@ -104,14 +104,14 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- GLASS UNDER THE SELECTED CARD -->
 		<image name="glassSlabC" extra="true">
-			<path>./glass/slabC.png</path>
+			<path>./glass/tod/{global:timeScene}/slabC.png</path>
 			<pos>0.3292 0.1315</pos>
 			<size>0.3417 0.787</size>
 			<zIndex>5</zIndex>
 		</image>
 		<!-- FOOTER -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/footerS.png</path>
+			<path>./glass/tod/{global:timeScene}/footerS.png</path>
 			<pos>0 0.9315</pos>
 			<size>1 0.1</size>
 			<zIndex>110</zIndex>
@@ -134,7 +134,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- game count chip under the selected card -->
 		<image name="glassChip" extra="true">
-			<path>./glass/chip.png</path>
+			<path>./glass/tod/{global:timeScene}/chip.png</path>
 			<pos>0.5 0.9125</pos>
 			<origin>0.5 0.5</origin>
 			<size>0.3417 0.1111</size>
@@ -178,14 +178,14 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- slimmer footer so it clears the artwork above it -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/footerL.png</path>
+			<path>./glass/tod/{global:timeScene}/footerL.png</path>
 			<pos>0 0.9315</pos>
 			<size>1 0.1</size>
 			<zIndex>110</zIndex>
 		</image>
 
 		<image name="backgroundGamelist" extra="true">
-			<path>./glass/bgBlur.jpg</path>
+			<path>./glass/tod/{global:timeScene}Blur.jpg</path>
 			<tile>false</tile>
 			<size>1 1</size>
 			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
@@ -230,7 +230,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- glass panel behind the game list -->
 		<image name="gamesZoneBack" extra="true">
-			<path>./glass/listPanel.png</path>
+			<path>./glass/tod/{global:timeScene}/listPanel.png</path>
 			<origin>0 0</origin>
 			<pos>0.6094 0.0037</pos>
 			<size>0.3958 0.9685</size>
@@ -267,7 +267,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- glass panel behind the plain list -->
 		<image name="gamesZoneBack" extra="true">
-			<path>./glass/listPanelB.png</path>
+			<path>./glass/tod/{global:timeScene}/listPanelB.png</path>
 			<origin>0 0</origin>
 			<pos>0.375 0.0037</pos>
 			<size>0.5833 0.9685</size>

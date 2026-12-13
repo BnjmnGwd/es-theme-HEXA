@@ -271,6 +271,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<cornerSize>48 48</cornerSize>
 			<width>0.5</width>
 			<maxHeight>0.7</maxHeight>
+			<menuShader>
+				<path>:/shaders/blur.glsl</path>
+				<blur>20</blur>
+			</menuShader>
 		</menuBackground>
 
 		<menuText name="menutitle">

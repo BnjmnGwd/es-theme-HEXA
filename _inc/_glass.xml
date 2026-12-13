@@ -221,6 +221,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	<view name="detailed" ifSubset="uiStyle:glass">
 
+		<!-- TV group raised so the footer clears it -->
+		<image name="videoContainer,videoBackFrame,randomVideosFx,led,rew,next,play" extra="true"><offsetY>-0.022</offsetY></image>
+		<video name="md_video"><offsetY>-0.022</offsetY></video>
+		<text name="logoContainer" extra="true"><offsetY>-0.022</offsetY></text>
+		<image name="logo"><offsetY>-0.022</offsetY></image>
+
 		<textlist name="gamelist">
 			<origin>1 0</origin>
 			<pos>0.974 0.052</pos>

@@ -60,7 +60,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		<text name="nowplayingTitle" extra="true">
 			<text>{music:title}</text>
 			<visible>{music:active}</visible>
-			<fontPath>./fonts/${font1}</fontPath>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0215</fontSize>
 			<pos>0.3229 0.0537</pos>
 			<size>0.3417 0.03</size>
@@ -76,7 +76,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		<text name="nowplayingArtist" extra="true">
 			<text>{music:artist}</text>
 			<visible>{music:active}</visible>
-			<fontPath>./fonts/${font2}</fontPath>
+			<fontPath>./fonts/Inter-Medium.otf</fontPath>
 			<fontSize>0.0165</fontSize>
 			<pos>0.3229 0.0815</pos>
 			<size>0.3417 0.022</size>

@@ -270,7 +270,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffffff</color>
 			<cornerSize>48 48</cornerSize>
 			<width>0.5</width>
-			<maxHeight>0.84</maxHeight>
+			<maxHeight>0.7</maxHeight>
 		</menuBackground>
 
 		<menuText name="menutitle">

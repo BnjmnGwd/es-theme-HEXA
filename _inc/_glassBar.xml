@@ -185,7 +185,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			</storyboard>
 		</image>
 		<image name="widgetbatohotIcon" extra="true">
-			<path>./nowplaying/sliders.svg</path>
+			<path>./nowplaying/controller.svg</path>
 			<pos>0.22917 0.0852</pos>
 			<origin>0.5 0.5</origin>
 			<maxSize>0.0229 0.0407</maxSize>

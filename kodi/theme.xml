@@ -8,5 +8,12 @@ By Helmic
 <formatVersion>7</formatVersion>
 
 	<include>./../theme.xml</include>
-	
+
+	<!-- Kodi has no games: the chip under the card says what it is instead of a game count -->
+	<view name="system" ifSubset="uiStyle:glass">
+		<text name="glassCount" extra="true">
+			<text>Kodi  ·  Media centre</text>
+		</text>
+	</view>
+
 </theme>

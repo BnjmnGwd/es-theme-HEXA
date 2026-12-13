@@ -273,7 +273,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<maxHeight>0.7</maxHeight>
 			<menuShader>
 				<path>:/shaders/blur.glsl</path>
-				<blur>20</blur>
+				<blur>12</blur>
 			</menuShader>
 		</menuBackground>
 

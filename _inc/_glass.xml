@@ -178,6 +178,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<zIndex>0</zIndex>
 		</image>
 
+		<image name="gamelistMask,basicMask,libraryMask" extra="true">
+			<visible>false</visible>
+		</image>
+
 		<image name="backgroundMaskGamelist" extra="true">
 			<visible>false</visible>
 		</image>

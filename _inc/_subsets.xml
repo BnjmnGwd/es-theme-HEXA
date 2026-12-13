@@ -41,6 +41,11 @@ By Helmic
 		<include tinyScreen="true" name="169" displayName="${lang.169}"/>
    </subset>
 
+    <subset name="nowPlayingBar" displayName="${lang.nowPlayingBar}">
+		<include name="on" displayName="${lang.nowPlayingOn}"/>
+        <include name="off" displayName="${lang.nowPlayingOff}"/>
+    </subset>
+
     <subset name="-" displayName="                                                                                                                                                                                                                                                            ">
 		<include name="                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "/>
     </subset>

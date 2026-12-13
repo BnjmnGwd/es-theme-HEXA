@@ -1,0 +1,172 @@
+<!--
+HEXA Theme for Retrobat 4+ / Batocera v32+
+By Helmic
+
+Now playing strip (ESPro) : a slim bar above the system cards with what the music plays.
+Press up on the system view to focus it : Y plays or pauses, A opens the music screen (it has the skip buttons).
+EmulationStation treats every system view extra named "nowplaying..." as part of the bar, plays their
+"focus" and "unfocus" storyboards, and fills the {music:...} bindings.
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+	<view name="system" ifSubset="nowPlayingBar:on">
+
+		<!-- STRIP -->
+		<rectangle name="nowplayingStrip" extra="true">
+			<pos>0.32 0.043</pos>
+			<size>0.36 0.032</size>
+			<pos ifSubset="themeRatio:54|43">0.25 0.043</pos>
+			<size ifSubset="themeRatio:54|43">0.5 0.032</size>
+			<color>000000a0</color>
+			<borderColor>${overlay.colorset}60</borderColor>
+			<borderSize>1</borderSize>
+			<roundCorners>6</roundCorners>
+			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="color" from="000000a0" to="${overlay.colorset}70" duration="200" mode="easeOut"/>
+				<animation property="borderColor" from="${overlay.colorset}60" to="${overlay.colorset}" duration="200" mode="easeOut"/>
+				<animation property="borderSize" from="1" to="2" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="color" from="${overlay.colorset}70" to="000000a0" duration="200" mode="easeOut"/>
+				<animation property="borderColor" from="${overlay.colorset}" to="${overlay.colorset}60" duration="200" mode="easeOut"/>
+				<animation property="borderSize" from="2" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
+		</rectangle>
+
+		<!-- COVER, or a note when the track has none -->
+		<image name="nowplayingCover" extra="true">
+			<path>{music:cover}</path>
+			<visible>!empty({music:cover})</visible>
+			<pos>0.3235 0.059</pos>
+			<pos ifSubset="themeRatio:54|43">0.2535 0.059</pos>
+			<origin>0 0.5</origin>
+			<maxSize>0.0135 0.024</maxSize>
+			<maxSize ifSubset="themeRatio:54|43">0.0192 0.024</maxSize>
+			<roundCorners>3</roundCorners>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>102</zIndex>
+		</image>
+
+		<image name="nowplayingNote" extra="true">
+			<path>./nowplaying/note.svg</path>
+			<visible>empty({music:cover})</visible>
+			<pos>0.3303 0.059</pos>
+			<pos ifSubset="themeRatio:54|43">0.2631 0.059</pos>
+			<origin>0.5 0.5</origin>
+			<maxSize>0.0104 0.0185</maxSize>
+			<maxSize ifSubset="themeRatio:54|43">0.0139 0.0185</maxSize>
+			<color>${overlay.colorset}</color>
+			<zIndex>102</zIndex>
+		</image>
+
+		<!-- TITLE - ARTIST -->
+		<text name="nowplayingText" extra="true">
+			<text>empty({music:artist}) ? {music:title} : {music:title} + "  -  " + {music:artist}</text>
+			<visible>{music:active}</visible>
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.0145</fontSize>
+			<fontSize ifSubset="themeRatio:54|43">0.012</fontSize>
+			<pos>0.3425 0.0565</pos>
+			<size>0.3045 0.022</size>
+			<pos ifSubset="themeRatio:54|43">0.2777 0.0565</pos>
+			<size ifSubset="themeRatio:54|43">0.4516 0.022</size>
+			<origin>0 0.5</origin>
+			<color>dddddd</color>
+			<glowColor>00000080</glowColor>
+			<glowOffset>1</glowOffset>
+			<glowSize>2</glowSize>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<singleLineScroll>true</singleLineScroll>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="color" from="dddddd" to="ffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="color" from="ffffff" to="dddddd" duration="200" mode="easeOut"/>
+			</storyboard>
+		</text>
+
+		<!-- NOTHING PLAYING : what A does once the bar has the focus -->
+		<text name="nowplayingIdle" extra="true">
+			<text>{music:focused} ? "${lang.nowPlayingPick}" : "${lang.nowPlayingIdle}"</text>
+			<visible>!{music:active}</visible>
+			<fontPath>./fonts/${font1}</fontPath>
+			<fontSize>0.0145</fontSize>
+			<fontSize ifSubset="themeRatio:54|43">0.012</fontSize>
+			<pos>0.3425 0.059</pos>
+			<size>0.3045 0.022</size>
+			<pos ifSubset="themeRatio:54|43">0.2777 0.059</pos>
+			<size ifSubset="themeRatio:54|43">0.4516 0.022</size>
+			<origin>0 0.5</origin>
+			<color>999999</color>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>true</forceUppercase>
+			<zIndex>103</zIndex>
+			<storyboard event="focus">
+				<animation property="color" from="999999" to="ffffff" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="color" from="ffffff" to="999999" duration="200" mode="easeOut"/>
+			</storyboard>
+		</text>
+
+		<!-- PLAYING / PAUSED -->
+		<image name="nowplayingPlaying" extra="true">
+			<path>./nowplaying/play.svg</path>
+			<visible>{music:playing}</visible>
+			<pos>0.6745 0.0565</pos>
+			<pos ifSubset="themeRatio:54|43">0.7445 0.0565</pos>
+			<origin>1 0.5</origin>
+			<maxSize>0.0083 0.0148</maxSize>
+			<maxSize ifSubset="themeRatio:54|43">0.0111 0.0148</maxSize>
+			<color>${overlay.colorset}</color>
+			<zIndex>103</zIndex>
+		</image>
+
+		<image name="nowplayingPaused" extra="true">
+			<path>./nowplaying/pause.svg</path>
+			<visible>{music:active} &amp;&amp; !{music:playing}</visible>
+			<pos>0.6745 0.0565</pos>
+			<pos ifSubset="themeRatio:54|43">0.7445 0.0565</pos>
+			<origin>1 0.5</origin>
+			<maxSize>0.0083 0.0148</maxSize>
+			<maxSize ifSubset="themeRatio:54|43">0.0111 0.0148</maxSize>
+			<color>999999</color>
+			<zIndex>103</zIndex>
+		</image>
+
+		<!-- PROGRESS -->
+		<rectangle name="nowplayingProgressTrack" extra="true">
+			<visible>{music:active} &amp;&amp; {music:duration} &gt; 0</visible>
+			<pos>0.3425 0.0682</pos>
+			<size>0.332 0.0028</size>
+			<pos ifSubset="themeRatio:54|43">0.2777 0.0682</pos>
+			<size ifSubset="themeRatio:54|43">0.4668 0.0028</size>
+			<color>ffffff20</color>
+			<borderSize>0</borderSize>
+			<zIndex>103</zIndex>
+		</rectangle>
+
+		<rectangle name="nowplayingProgress" extra="true">
+			<visible>{music:active} &amp;&amp; {music:duration} &gt; 0</visible>
+			<pos>0.3425 0.0682</pos>
+			<size>0.332 0.0028</size>
+			<w>0.332 * {music:progress}</w>
+			<pos ifSubset="themeRatio:54|43">0.2777 0.0682</pos>
+			<size ifSubset="themeRatio:54|43">0.4668 0.0028</size>
+			<w ifSubset="themeRatio:54|43">0.4668 * {music:progress}</w>
+			<color>${overlay.colorset}</color>
+			<borderSize>0</borderSize>
+			<zIndex>104</zIndex>
+		</rectangle>
+
+	</view>
+
+</theme>

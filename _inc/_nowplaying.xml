@@ -3,7 +3,7 @@ HEXA Theme for Retrobat 4+ / Batocera v32+
 By Helmic
 
 Now playing strip (ESPro) : a slim bar above the system cards with what the music plays.
-Press up on the system view to focus it : left/right skip, Y plays or pauses, A opens the music screen.
+Press up on the system view to focus it : Y plays or pauses, A opens the music screen (it has the skip buttons).
 EmulationStation treats every system view extra named "nowplaying..." as part of the bar, plays their
 "focus" and "unfocus" storyboards, and fills the {music:...} bindings.
 -->

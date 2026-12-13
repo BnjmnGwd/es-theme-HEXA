@@ -177,7 +177,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</image>
 
 		<image name="backgroundGamelist" extra="true">
-			<path>./glass/bg.jpg</path>
+			<path>./glass/bgBlur.jpg</path>
 			<size>1 1</size>
 			<maxSize ifSubset="themeRatio:43|54">99 1</maxSize>
 			<color>ffffff</color>
@@ -194,7 +194,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</image>
 
 		<image name="glassGlow" extra="true">
-			<path>./glass/glow.png</path>
+			<path>./glass/glowBlur.png</path>
 			<size>1 1</size>
 			<pos>0.5 0.5</pos>
 			<origin>0.5 0.5</origin>

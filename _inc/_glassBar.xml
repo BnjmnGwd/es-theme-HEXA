@@ -130,7 +130,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		     Left and right move along the row once up has focused it. -->
 
 		<image name="widgetfreeviewGlass" extra="true">
-			<path>./glass/tod/{global:timeScene}/btn.png</path>
+			<path>./glass/tod/{global:timeScene}/btnFreeview.png</path>
 			<pos>0.13125 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -162,7 +162,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetbatohotGlass" extra="true">
-			<path>./glass/tod/{global:timeScene}/btn.png</path>
+			<path>./glass/tod/{global:timeScene}/btnBatohot.png</path>
 			<pos>0.19167 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -194,7 +194,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetartGlass" extra="true">
-			<path>./glass/tod/{global:timeScene}/btn.png</path>
+			<path>./glass/tod/{global:timeScene}/btnArt.png</path>
 			<pos>0.71667 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>
@@ -226,7 +226,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<image name="widgetpowerGlass" extra="true">
-			<path>./glass/tod/{global:timeScene}/btn.png</path>
+			<path>./glass/tod/{global:timeScene}/btnPower.png</path>
 			<pos>0.775 0.0037</pos>
 			<size>0.09167 0.163</size>
 			<color>ffffff</color>

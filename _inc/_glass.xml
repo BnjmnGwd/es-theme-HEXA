@@ -269,7 +269,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<path>./glass/menubg.png</path>
 			<color>ffffffff</color>
 			<cornerSize>48 48</cornerSize>
-			<width>0.5</width>
+			<width>0.62</width>
 			<maxHeight>0.78</maxHeight>
 			<contentPadding>0.026</contentPadding>
 			<menuShader>
@@ -298,7 +298,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<selectorImage>./glass/menusel.png</selectorImage>
 			<selectorCornerSize>22 22</selectorCornerSize>
 			<selectorInset>0.0035</selectorInset>
-			<selectorColor>ffffffff</selectorColor>
+			<selectorColor>ffffffcc</selectorColor>
 			<selectedColor>ffffff</selectedColor>
 			<separatorColor>00000000</separatorColor>
 		</menuText>
@@ -317,7 +317,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<menuGroup name="menugroup">
 			<color>a9bbdf</color>
 			<backgroundColor>00000000</backgroundColor>
-			<separatorColor>ffffff1a</separatorColor>
+			<separatorColor>00000000</separatorColor>
 			<fontPath>./fonts/${font1}</fontPath>
 			<fontSize>0.0175</fontSize>
 		</menuGroup>

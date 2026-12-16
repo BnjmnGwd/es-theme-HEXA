@@ -270,11 +270,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<color>ffffffff</color>
 			<cornerSize>48 48</cornerSize>
 			<width>0.62</width>
+			<fadePath>./glass/nofade.png</fadePath>
 			<maxHeight>0.78</maxHeight>
 			<contentPadding>0.026</contentPadding>
 			<menuShader>
 				<path>:/shaders/blur.glsl</path>
-				<blur>12</blur>
+				<blur>16</blur>
 			</menuShader>
 		</menuBackground>
 

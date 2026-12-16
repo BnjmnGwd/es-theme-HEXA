@@ -339,7 +339,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</text>
 
 		<text name="glassHeadCount" extra="true">
-			<text>{game:system:total} games</text>
+			<text>{system:total} games</text>
 			<fontPath>./fonts/Inter-Medium.otf</fontPath>
 			<fontSize>0.0185</fontSize>
 			<color>c4d3f5d0</color>

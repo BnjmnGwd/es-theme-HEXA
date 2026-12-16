@@ -269,7 +269,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			</storyboard>
 		</image>
 
-		<!-- EQUALISER : a glass panel with bars that dance while music plays (eqBarN), flat otherwise (eqBarNFlat). Not focusable -->
+		<!-- EQUALISER : a glass panel with bars that dance while music plays (eqBarN), flat otherwise (eqBarNFlat). Not focusable.
+		     Rectangles draw down from their pos whatever the origin, so the bars animate y with h to grow upwards. -->
 		<image name="eqGlass" extra="true">
 			<path>./glass/tod/{global:timeScene}/eqPanel.png</path>
 			<pos>0.12083 0.0037</pos>
@@ -278,172 +279,163 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<zIndex>101</zIndex>
 		</image>
 		<rectangle name="eqBar1" extra="true">
-			<pos>0.15365 0.1111</pos>
+			<pos>0.15365 0.0999</pos>
 			<size>0.0052 0.0112</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0112" to="0.0333" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0999" to="0.0778" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar1Flat" extra="true">
-			<pos>0.15365 0.1111</pos>
+			<pos>0.15365 0.0999</pos>
 			<size>0.0052 0.0112</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar2" extra="true">
-			<pos>0.16406 0.1111</pos>
+			<pos>0.16406 0.0986</pos>
 			<size>0.0052 0.0125</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0125" to="0.0380" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0986" to="0.0731" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar2Flat" extra="true">
-			<pos>0.16406 0.1111</pos>
+			<pos>0.16406 0.0986</pos>
 			<size>0.0052 0.0125</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar3" extra="true">
-			<pos>0.17448 0.1111</pos>
+			<pos>0.17448 0.1016</pos>
 			<size>0.0052 0.0095</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0095" to="0.0395" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.1016" to="0.0716" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar3Flat" extra="true">
-			<pos>0.17448 0.1111</pos>
+			<pos>0.17448 0.1016</pos>
 			<size>0.0052 0.0095</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar4" extra="true">
-			<pos>0.18490 0.1111</pos>
+			<pos>0.18490 0.0993</pos>
 			<size>0.0052 0.0118</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0118" to="0.0482" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0993" to="0.0629" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar4Flat" extra="true">
-			<pos>0.18490 0.1111</pos>
+			<pos>0.18490 0.0993</pos>
 			<size>0.0052 0.0118</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar5" extra="true">
-			<pos>0.19531 0.1111</pos>
+			<pos>0.19531 0.0980</pos>
 			<size>0.0052 0.0131</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0131" to="0.0508" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0980" to="0.0603" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar5Flat" extra="true">
-			<pos>0.19531 0.1111</pos>
+			<pos>0.19531 0.0980</pos>
 			<size>0.0052 0.0131</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar6" extra="true">
-			<pos>0.20573 0.1111</pos>
+			<pos>0.20573 0.0959</pos>
 			<size>0.0052 0.0152</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0152" to="0.0310" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0959" to="0.0801" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar6Flat" extra="true">
-			<pos>0.20573 0.1111</pos>
+			<pos>0.20573 0.0959</pos>
 			<size>0.0052 0.0152</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar7" extra="true">
-			<pos>0.21615 0.1111</pos>
+			<pos>0.21615 0.1009</pos>
 			<size>0.0052 0.0102</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0102" to="0.0326" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.1009" to="0.0785" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar7Flat" extra="true">
-			<pos>0.21615 0.1111</pos>
+			<pos>0.21615 0.1009</pos>
 			<size>0.0052 0.0102</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar8" extra="true">
-			<pos>0.22656 0.1111</pos>
+			<pos>0.22656 0.1007</pos>
 			<size>0.0052 0.0104</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0104" to="0.0428" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.1007" to="0.0683" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar8Flat" extra="true">
-			<pos>0.22656 0.1111</pos>
+			<pos>0.22656 0.1007</pos>
 			<size>0.0052 0.0104</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
 		</rectangle>
 		<rectangle name="eqBar9" extra="true">
-			<pos>0.23698 0.1111</pos>
+			<pos>0.23698 0.0985</pos>
 			<size>0.0052 0.0126</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
 				<animation property="h" from="0.0126" to="0.0314" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="y" from="0.0985" to="0.0797" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar9Flat" extra="true">
-			<pos>0.23698 0.1111</pos>
+			<pos>0.23698 0.0985</pos>
 			<size>0.0052 0.0126</size>
-			<origin>0 1</origin>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>

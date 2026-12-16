@@ -391,17 +391,15 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	<view name="menu" ifSubset="uiStyle:glass">
 
+		<!-- the panel is a frosted copy of the time-of-day background (see menu_day ... menu_night below) -->
 		<menuBackground name="menubg">
-			<path>./glass/menubg.png</path>
+			<path>./glass/tod/night/menubg.png</path>
 			<color>ffffffff</color>
-			<cornerSize>48 48</cornerSize>
-			<width>0.5</width>
+			<cornerSize>80 80</cornerSize>
+			<width>0.62</width>
 			<maxHeight>0.78</maxHeight>
 			<contentPadding>0.026</contentPadding>
-			<menuShader>
-				<path>:/shaders/blur.glsl</path>
-				<blur>12</blur>
-			</menuShader>
+			<fadePath>./glass/nofade.png</fadePath>
 		</menuBackground>
 
 		<menuText name="menutitle">
@@ -412,26 +410,26 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<menuText name="menufooter">
 			<fontSize>0.018</fontSize>
-			<color>c9d3ea</color>
+			<color>d5daf0</color>
 		</menuText>
 
 		<menuText name="menutext">
 			<fontSize>0.0195</fontSize>
-			<color>e9ecf6</color>
+			<color>f4f5fc</color>
 			<uppercase>false</uppercase>
 			<rowPadding>0.0085</rowPadding>
 			<rowInset>0.014</rowInset>
 			<selectorImage>./glass/menusel.png</selectorImage>
 			<selectorCornerSize>22 22</selectorCornerSize>
 			<selectorInset>0.0035</selectorInset>
-			<selectorColor>ffffffff</selectorColor>
+			<selectorColor>ffffffd0</selectorColor>
 			<selectedColor>ffffff</selectedColor>
 			<separatorColor>00000000</separatorColor>
 		</menuText>
 
 		<menuTextSmall name="menutextsmall">
 			<fontSize>0.016</fontSize>
-			<color>b4c0dc</color>
+			<color>cfd5ee</color>
 		</menuTextSmall>
 
 		<menuButton name="menubutton">
@@ -441,11 +439,129 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</menuButton>
 
 		<menuGroup name="menugroup">
-			<color>a9bbdf</color>
+			<color>c4cdee</color>
 			<backgroundColor>00000000</backgroundColor>
-			<separatorColor>ffffff1a</separatorColor>
+			<separatorColor>00000000</separatorColor>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0175</fontSize>
+		</menuGroup>
+
+	</view>
+
+	<!-- ink and panel per time-of-day scene : dark on the bright scenes, white at night -->
+	<view name="menu_day" ifSubset="uiStyle:glass">
+
+		<menuBackground name="menubg">
+			<path>./glass/tod/day/menubg.png</path>
+		</menuBackground>
+
+		<menuText name="menutitle">
+			<color>18233f</color>
+		</menuText>
+
+		<menuText name="menufooter">
+			<color>3f4c72</color>
+		</menuText>
+
+		<menuText name="menutext">
+			<color>1e2a47</color>
+			<selectedColor>18233f</selectedColor>
+			<selectorColor>18233f26</selectorColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<color>3f4c72</color>
+		</menuTextSmall>
+
+		<menuGroup name="menugroup">
+			<color>47587f</color>
+		</menuGroup>
+
+	</view>
+	<view name="menu_sunrise" ifSubset="uiStyle:glass">
+
+		<menuBackground name="menubg">
+			<path>./glass/tod/sunrise/menubg.png</path>
+		</menuBackground>
+
+		<menuText name="menutitle">
+			<color>2a2140</color>
+		</menuText>
+
+		<menuText name="menufooter">
+			<color>4f4366</color>
+		</menuText>
+
+		<menuText name="menutext">
+			<color>2f2646</color>
+			<selectedColor>2a2140</selectedColor>
+			<selectorColor>2a214026</selectorColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<color>4f4366</color>
+		</menuTextSmall>
+
+		<menuGroup name="menugroup">
+			<color>5b4e73</color>
+		</menuGroup>
+
+	</view>
+	<view name="menu_dusk" ifSubset="uiStyle:glass">
+
+		<menuBackground name="menubg">
+			<path>./glass/tod/dusk/menubg.png</path>
+		</menuBackground>
+
+		<menuText name="menutitle">
+			<color>2d1f3d</color>
+		</menuText>
+
+		<menuText name="menufooter">
+			<color>574263</color>
+		</menuText>
+
+		<menuText name="menutext">
+			<color>33243f</color>
+			<selectedColor>2d1f3d</selectedColor>
+			<selectorColor>2d1f3d26</selectorColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<color>574263</color>
+		</menuTextSmall>
+
+		<menuGroup name="menugroup">
+			<color>644c70</color>
+		</menuGroup>
+
+	</view>
+	<view name="menu_night" ifSubset="uiStyle:glass">
+
+		<menuBackground name="menubg">
+			<path>./glass/tod/night/menubg.png</path>
+		</menuBackground>
+
+		<menuText name="menutitle">
+			<color>ffffff</color>
+		</menuText>
+
+		<menuText name="menufooter">
+			<color>d5daf0</color>
+		</menuText>
+
+		<menuText name="menutext">
+			<color>f4f5fc</color>
+			<selectedColor>ffffff</selectedColor>
+			<selectorColor>ffffffd0</selectorColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<color>cfd5ee</color>
+		</menuTextSmall>
+
+		<menuGroup name="menugroup">
+			<color>c4cdee</color>
 		</menuGroup>
 
 	</view>

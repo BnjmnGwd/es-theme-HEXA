@@ -419,6 +419,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<uppercase>false</uppercase>
 			<rowPadding>0.0085</rowPadding>
 			<rowInset>0.014</rowInset>
+			<iconScale>1.7</iconScale>
+			<iconGap>0.02</iconGap>
 			<selectorImage>./glass/menusel.png</selectorImage>
 			<selectorCornerSize>22 22</selectorCornerSize>
 			<selectorInset>0.0035</selectorInset>

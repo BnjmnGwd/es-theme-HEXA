@@ -170,6 +170,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
 			<zIndex>120</zIndex>
+			<storyboard><animation property="opacity" from="0" to="1" duration="280" mode="easeOut"/><animation property="offsetY" from="0.01" to="0" duration="280" mode="easeOut"/></storyboard>
 		</text>
 		<text name="glassCountNum" extra="true">
 			<text>{system:total} games</text>
@@ -184,6 +185,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
 			<zIndex>120</zIndex>
+			<storyboard><animation property="opacity" from="0" to="1" duration="280" mode="easeOut" begin="70"/><animation property="offsetY" from="0.01" to="0" duration="280" mode="easeOut" begin="70"/></storyboard>
 		</text>
 
 		<image name="arrowL,arrowR" extra="true">
@@ -225,6 +227,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
 			<zIndex>120</zIndex>
+			<changeAnimation>280</changeAnimation>
 		</text>
 		<text name="pinnedPlayTotal" extra="true">
 			<text>{game:gametime} == 0 ? "" : shortseconds({game:gametime}) + " total"</text>
@@ -239,6 +242,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
 			<zIndex>120</zIndex>
+			<changeAnimation>280</changeAnimation>
 		</text>
 
 		<image name="backgroundGamelist" extra="true">

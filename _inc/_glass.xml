@@ -159,7 +159,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<text>{system:fullName}  ·  {system:total} games</text>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0225</fontSize>
-			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
+			<color>({global:timeScene} == "day" ? 455491839 : (0 - 1))</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.8073 0.95</pos>
 			<origin>0.5 0.5</origin>
@@ -200,7 +200,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<text>{game:gametime} == 0 ? "Not played yet" : "Played for " + expandseconds({game:gametime})</text>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0225</fontSize>
-			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
+			<color>({global:timeScene} == "day" ? 455491839 : (0 - 1))</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.8073 0.95</pos>
 			<origin>0.5 0.5</origin>
@@ -689,7 +689,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<!-- ink and panel per time-of-day scene : dark on the bright scenes, white at night -->
 	<view name="menu_day" ifSubset="uiStyle:glass">
 
-		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<!-- the footer prompts follow the glass under them : dark ink on the day glass, white on the darker glass of the other scenes -->
 		<helpsystem name="help">
 			<textColor>18233f</textColor>
 			<iconColor>18233f</iconColor>
@@ -725,10 +725,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	</view>
 	<view name="menu_sunrise" ifSubset="uiStyle:glass">
 
-		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<!-- the footer prompts follow the glass under them : dark ink on the day glass, white on the darker glass of the other scenes -->
 		<helpsystem name="help">
-			<textColor>2a2140</textColor>
-			<iconColor>2a2140</iconColor>
+			<textColor>ffffff</textColor>
+			<iconColor>ffffff</iconColor>
 		</helpsystem>
 
 		<menuBackground name="menubg">
@@ -761,10 +761,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	</view>
 	<view name="menu_dusk" ifSubset="uiStyle:glass">
 
-		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<!-- the footer prompts follow the glass under them : dark ink on the day glass, white on the darker glass of the other scenes -->
 		<helpsystem name="help">
-			<textColor>2d1f3d</textColor>
-			<iconColor>2d1f3d</iconColor>
+			<textColor>ffffff</textColor>
+			<iconColor>ffffff</iconColor>
 		</helpsystem>
 
 		<menuBackground name="menubg">
@@ -797,7 +797,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	</view>
 	<view name="menu_night" ifSubset="uiStyle:glass">
 
-		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<!-- the footer prompts follow the glass under them : dark ink on the day glass, white on the darker glass of the other scenes -->
 		<helpsystem name="help">
 			<textColor>ffffff</textColor>
 			<iconColor>ffffff</iconColor>

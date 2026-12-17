@@ -46,11 +46,14 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<helpsystem name="help">
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
-			<fontSize>0.0175</fontSize>
+			<fontSize>0.017</fontSize>
 			<textColor>ffffff</textColor>
-			<iconColor>dfe8ff</iconColor>
+			<iconColor>ffffff</iconColor>
 			<glowColor>00000000</glowColor>
-			<pos>0.03 0.9815</pos>
+			<uppercase>false</uppercase>
+			<maxWidth>0.583</maxWidth>
+			<origin>0 0.5</origin>
+			<pos>0.0295 0.95</pos>
 			<zIndex>120</zIndex>
 		</helpsystem>
 
@@ -99,21 +102,27 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<carousel name="systemcarousel">
 			<pos>0 0.025</pos>
 			<size>1 1</size>
-			<logoSize>1 0.744</logoSize>
+			<logoSize>1 0.757</logoSize>
 		</carousel>
 
 		<!-- GLASS UNDER THE SELECTED CARD -->
 		<image name="glassSlabC" extra="true">
 			<path>./glass/tod/{global:timeScene}/slabC.png</path>
 			<pos>0.3292 0.1315</pos>
-			<size>0.3417 0.787</size>
+			<size>0.3417 0.802</size>
 			<zIndex>5</zIndex>
 		</image>
 		<!-- FOOTER -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/tod/{global:timeScene}/footerS.png</path>
-			<pos>0 0.9315</pos>
-			<size>1 0.1</size>
+			<path>./glass/tod/{global:timeScene}/footHomeL.png</path>
+			<pos>0.0052 0.9037</pos>
+			<size>0.625 0.0926</size>
+			<zIndex>110</zIndex>
+		</image>
+		<image name="glassFooterR" extra="true">
+			<path>./glass/tod/{global:timeScene}/footHomeR.png</path>
+			<pos>0.6198 0.9037</pos>
+			<size>0.375 0.0926</size>
 			<zIndex>110</zIndex>
 		</image>
 
@@ -134,11 +143,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- game count chip under the selected card -->
 		<image name="glassChip" extra="true">
-			<path>./glass/tod/{global:timeScene}/chip.png</path>
-			<pos>0.5 0.9125</pos>
-			<origin>0.5 0.5</origin>
-			<size>0.3417 0.1111</size>
-			<zIndex>19</zIndex>
+			<visible>false</visible>
 		</image>
 
 		<text name="systemNameCarousel" extra="true">
@@ -153,16 +158,16 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="glassCount" extra="true">
 			<text>{system:fullName}  ·  {system:total} games</text>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
-			<fontSize>0.0185</fontSize>
-			<color>ffffffe6</color>
+			<fontSize>0.0225</fontSize>
+			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
-			<pos>0.5 0.9125</pos>
+			<pos>0.8073 0.95</pos>
 			<origin>0.5 0.5</origin>
-			<size>0.32 0.04</size>
+			<size>0.35 0.05</size>
 			<alignment>center</alignment>
 			<verticalAlignment>center</verticalAlignment>
 			<forceUppercase>false</forceUppercase>
-			<zIndex>20</zIndex>
+			<zIndex>120</zIndex>
 		</text>
 
 		<image name="arrowL,arrowR" extra="true">
@@ -178,11 +183,33 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- slimmer footer so it clears the artwork above it -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/tod/{global:timeScene}/footerL.png</path>
-			<pos>0 0.9315</pos>
-			<size>1 0.1</size>
+			<path>./glass/tod/{global:timeScene}/footListL.png</path>
+			<pos>0.0052 0.9037</pos>
+			<size>0.625 0.0926</size>
 			<zIndex>110</zIndex>
 		</image>
+		<image name="glassFooterR" extra="true">
+			<path>./glass/tod/{global:timeScene}/footListR.png</path>
+			<pos>0.6198 0.9037</pos>
+			<size>0.375 0.0926</size>
+			<zIndex>110</zIndex>
+		</image>
+
+		<!-- the right footer widget : total time played on the highlighted game -->
+		<text name="glassPlayTime" extra="true">
+			<text>{game:gametime} == 0 ? "Not played yet" : "Played for " + expandseconds({game:gametime})</text>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
+			<fontSize>0.0225</fontSize>
+			<color>ffffff</color>
+			<glowColor>00000000</glowColor>
+			<pos>0.8073 0.95</pos>
+			<origin>0.5 0.5</origin>
+			<size>0.35 0.05</size>
+			<alignment>center</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>120</zIndex>
+		</text>
 
 		<image name="backgroundGamelist" extra="true">
 			<path>./glass/tod/{global:timeScene}Blur.jpg</path>
@@ -232,8 +259,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<image name="gamesZoneBack" extra="true">
 			<path>./glass/tod/{global:timeScene}/listPanel.png</path>
 			<origin>0 0</origin>
-			<pos>0.6094 0.0037</pos>
-			<size>0.3958 0.9685</size>
+			<pos>0.6198 0.0222</pos>
+			<size>0.375 0.8852</size>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<tile>false</tile>
@@ -269,8 +296,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<image name="gamesZoneBack" extra="true">
 			<path>./glass/tod/{global:timeScene}/listPanelB.png</path>
 			<origin>0 0</origin>
-			<pos>0.375 0.0037</pos>
-			<size>0.5833 0.9685</size>
+			<pos>0.3854 0.0222</pos>
+			<size>0.6094 0.8852</size>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<zIndex>12</zIndex>
@@ -292,13 +319,13 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<textlist name="gamelist">
 			<origin>0.5 0</origin>
-			<pos>0.6667 0.1185</pos>
-			<size>0.5208 0.7944</size>
+			<pos>0.6901 0.1185</pos>
+			<size>0.5469 0.7556</size>
 			<fontPath>./fonts/Inter-Medium.otf</fontPath>
-			<fontSize>0.024</fontSize>
+			<fontSize>0.0255</fontSize>
 			<alignment>left</alignment>
 			<horizontalMargin>0.018</horizontalMargin>
-			<lines>13</lines>
+			<lines>12</lines>
 			<primaryColor>ffffffe6</primaryColor>
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>
@@ -319,10 +346,63 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="detailed" ifSubset="uiStyle:glass">
 
 		<!-- TV group raised so the footer clears it -->
-		<image name="videoContainer,videoBackFrame,randomVideosFx,led,rew,next,play" extra="true"><offsetY>-0.022</offsetY></image>
-		<video name="md_video"><offsetY>-0.022</offsetY></video>
-		<text name="logoContainer" extra="true"><offsetY>-0.022</offsetY></text>
-		<image name="logo"><offsetY>-0.022</offsetY></image>
+		<image name="videoContainer,videoBackFrame,randomVideosFx,led,rew,next,play" extra="true"><offsetY>-0.036</offsetY></image>
+		<video name="md_video"><offsetY>-0.036</offsetY></video>
+		<text name="logoContainer" extra="true"><offsetY>-0.036</offsetY></text>
+		<image name="logo"><offsetY>-0.05</offsetY><scale>0.93</scale><scaleOrigin>0.5 0</scaleOrigin></image>
+
+		<!-- game information on a darker glass panel -->
+		<image name="glassInfo" extra="true">
+			<path>./glass/tod/{global:timeScene}/infoPanel.png</path>
+			<pos>-0.0031 0.0130</pos>
+			<size>0.3823 0.3685</size>
+			<zIndex>8</zIndex>
+		</image>
+
+		<text name="md_description">
+			<fontSize>0.0215</fontSize>
+			<fontSize ifSubset="descriptionFontSize:0.018" tinyScreen="false">0.0215</fontSize>
+			<fontSize ifSubset="descriptionFontSize:0.020" tinyScreen="false">0.0235</fontSize>
+			<color>ffffff</color>
+			<glowColor>00000000</glowColor>
+			<lineSpacing>1.3</lineSpacing>
+			<forceUppercase>false</forceUppercase>
+		</text>
+
+		<text name="md_name">
+			<pos>0.0134375 0.036</pos>
+			<fontSize>0.0225</fontSize>
+			<forceUppercase>false</forceUppercase>
+			<glowColor>00000000</glowColor>
+		</text>
+
+		<datetime name="md_releasedate">
+			<fontSize>0.0165</fontSize>
+			<color>d8def2</color>
+			<glowColor>00000000</glowColor>
+			<forceUppercase>false</forceUppercase>
+		</datetime>
+
+		<image name="md_flag,ghost_flag">
+			<maxSize>0.032 0.03</maxSize>
+		</image>
+		<text name="md_players">
+			<fontSize>0.03</fontSize>
+			<size>0.045 0.03</size>
+			<color>ffffff</color>
+			<glowColor>00000000</glowColor>
+			<pos>0.113 0.112</pos>
+		</text>
+		<image name="md_manual,md_nomanual,ghost_manual"><maxSize>0.03 0.03</maxSize><pos>0.15 0.112</pos></image>
+		<image name="md_savestate,md_nosavestate,ghost_savestate"><maxSize>0.03 0.03</maxSize><pos>0.182 0.112</pos></image>
+		<image name="md_cheevos,md_notcheevos,ghost_cheevos"><maxSize>0.03 0.03</maxSize><pos>0.214 0.112</pos></image>
+		<image name="md_kidgame,md_notkidgame,ghost_kidgame"><maxSize>0.03 0.03</maxSize><pos>0.246 0.112</pos></image>
+		<image name="md_hidden,ghost_hidden"><maxSize>0.03 0.03</maxSize><pos>0.278 0.112</pos></image>
+		<image name="ghost_manual,ghost_savestate,ghost_cheevos,ghost_kidgame,ghost_hidden" extra="true"><color>ffffff55</color></image>
+		<image name="md_manual,md_savestate,md_cheevos,md_kidgame,md_hidden"><color>ffffff</color></image>
+
+		<!-- the box art a little smaller -->
+		<image name="md_image"><size>0.165 0.25</size></image>
 
 		<text name="glassHeadName" extra="true">
 			<text>${system.fullName}</text>
@@ -355,10 +435,10 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<textlist name="gamelist">
 			<origin>1 0</origin>
 			<pos>0.974 0.1185</pos>
-			<size>0.3333 0.7944</size>
-			<fontSize>0.024</fontSize>
+			<size>0.3333 0.7556</size>
+			<fontSize>0.0255</fontSize>
 			<horizontalMargin>0.018</horizontalMargin>
-			<lines>13</lines>
+			<lines>12</lines>
 			<primaryColor>ffffffe6</primaryColor>
 			<secondaryColor>ffffffe6</secondaryColor>
 			<glowColor>00000000</glowColor>

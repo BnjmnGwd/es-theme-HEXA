@@ -422,7 +422,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="md_genre,md_developer,md_publisher,md_playcount,md_gametime,md_lbl_developer,md_lbl_playcount,md_lbl_gametime,md_lbl_lastplayed,md_lbl_genre,md_lbl_releasedate,md_lbl_rating,md_lbl_publisher,md_lbl_players"><visible>false</visible></text>
 		<datetime name="md_lastplayed"><visible>false</visible></datetime>
 		<rating name="md_rating">
-			<pos>0.215 0.0705</pos>
+			<pos>0.25 0.0705</pos>
 			<origin>0 1</origin>
 			<h>0.024</h>
 			<zIndex>13</zIndex>
@@ -435,18 +435,27 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<datetime name="md_releasedate"><visible>false</visible></datetime>
 
 		<image name="md_flag,ghost_flag"><visible>false</visible></image>
-		<text name="md_players">
-			<fontSize>0.03</fontSize>
-			<size>0.045 0.03</size>
+		<!-- players as "1p - 2p" (the stock text shows the raw "1-2") -->
+		<text name="md_players"><visible>false</visible></text>
+		<text name="glassPlayers" extra="true">
+			<text>playerlabel({game:players})</text>
+			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
+			<fontSize>0.0215</fontSize>
 			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
+			<origin>0 1</origin>
 			<pos>0.0134375 0.072</pos>
+			<size>0.062 0.03</size>
+			<alignment>left</alignment>
+			<verticalAlignment>center</verticalAlignment>
+			<forceUppercase>false</forceUppercase>
+			<zIndex>15</zIndex>
 		</text>
-		<image name="md_manual,md_nomanual,ghost_manual"><maxSize>0.03 0.03</maxSize><pos>0.05 0.072</pos></image>
-		<image name="md_savestate,md_nosavestate,ghost_savestate"><maxSize>0.03 0.03</maxSize><pos>0.082 0.072</pos></image>
-		<image name="md_cheevos,md_notcheevos,ghost_cheevos"><maxSize>0.03 0.03</maxSize><pos>0.114 0.072</pos></image>
-		<image name="md_kidgame,md_notkidgame,ghost_kidgame"><maxSize>0.03 0.03</maxSize><pos>0.146 0.072</pos></image>
-		<image name="md_hidden,ghost_hidden"><maxSize>0.03 0.03</maxSize><pos>0.178 0.072</pos></image>
+		<image name="md_manual,md_nomanual,ghost_manual"><maxSize>0.03 0.03</maxSize><pos>0.08 0.072</pos></image>
+		<image name="md_savestate,md_nosavestate,ghost_savestate"><maxSize>0.03 0.03</maxSize><pos>0.112 0.072</pos></image>
+		<image name="md_cheevos,md_notcheevos,ghost_cheevos"><maxSize>0.03 0.03</maxSize><pos>0.144 0.072</pos></image>
+		<image name="md_kidgame,md_notkidgame,ghost_kidgame"><maxSize>0.03 0.03</maxSize><pos>0.176 0.072</pos></image>
+		<image name="md_hidden,ghost_hidden"><maxSize>0.03 0.03</maxSize><pos>0.208 0.072</pos></image>
 		<image name="ghost_manual,ghost_savestate,ghost_cheevos,ghost_kidgame,ghost_hidden" extra="true"><color>ffffff55</color></image>
 		<image name="md_manual,md_savestate,md_cheevos,md_kidgame,md_hidden"><color>ffffff</color></image>
 

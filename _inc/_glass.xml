@@ -473,14 +473,21 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<!-- the panel is a frosted copy of the time-of-day background (see menu_day ... menu_night below) -->
 		<menuBackground name="menubg">
-			<path>./glass/tod/night/menubg.png</path>
+			<path>./glass/tod/night/popup.png</path>
+			<cornerSize>40 40</cornerSize>
+			<menuPath>./glass/tod/night/menubg.png</menuPath>
+			<menuCornerSize>160 160</menuCornerSize>
 			<color>ffffffff</color>
-			<cornerSize>160 160</cornerSize>
 			<designHeight>2160</designHeight>
 			<width>0.62</width>
 			<maxHeight>0.77</maxHeight>
 			<contentPadding>0.026</contentPadding>
 			<fadePath>./glass/nofade.png</fadePath>
+			<!-- popups, notifications and dialogs blur only what is behind them -->
+			<menuShader>
+				<path>:/shaders/blur.glsl</path>
+				<blur>10</blur>
+			</menuShader>
 		</menuBackground>
 
 		<menuText name="menutitle">
@@ -536,7 +543,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="menu_day" ifSubset="uiStyle:glass">
 
 		<menuBackground name="menubg">
-			<path>./glass/tod/day/menubg.png</path>
+			<path>./glass/tod/day/popup.png</path>
+			<menuPath>./glass/tod/day/menubg.png</menuPath>
 		</menuBackground>
 
 		<menuText name="menutitle">
@@ -565,7 +573,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="menu_sunrise" ifSubset="uiStyle:glass">
 
 		<menuBackground name="menubg">
-			<path>./glass/tod/sunrise/menubg.png</path>
+			<path>./glass/tod/sunrise/popup.png</path>
+			<menuPath>./glass/tod/sunrise/menubg.png</menuPath>
 		</menuBackground>
 
 		<menuText name="menutitle">
@@ -594,7 +603,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="menu_dusk" ifSubset="uiStyle:glass">
 
 		<menuBackground name="menubg">
-			<path>./glass/tod/dusk/menubg.png</path>
+			<path>./glass/tod/dusk/popup.png</path>
+			<menuPath>./glass/tod/dusk/menubg.png</menuPath>
 		</menuBackground>
 
 		<menuText name="menutitle">
@@ -623,7 +633,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="menu_night" ifSubset="uiStyle:glass">
 
 		<menuBackground name="menubg">
-			<path>./glass/tod/night/menubg.png</path>
+			<path>./glass/tod/night/popup.png</path>
+			<menuPath>./glass/tod/night/menubg.png</menuPath>
 		</menuBackground>
 
 		<menuText name="menutitle">

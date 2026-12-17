@@ -395,34 +395,36 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<menuBackground name="menubg">
 			<path>./glass/tod/night/menubg.png</path>
 			<color>ffffffff</color>
-			<cornerSize>80 80</cornerSize>
+			<cornerSize>160 160</cornerSize>
+			<designHeight>2160</designHeight>
 			<width>0.62</width>
-			<maxHeight>0.78</maxHeight>
+			<maxHeight>0.77</maxHeight>
 			<contentPadding>0.026</contentPadding>
 			<fadePath>./glass/nofade.png</fadePath>
 		</menuBackground>
 
 		<menuText name="menutitle">
-			<fontSize>0.034</fontSize>
+			<fontSize>0.039</fontSize>
 			<color>ffffff</color>
 			<uppercase>false</uppercase>
 		</menuText>
 
 		<menuText name="menufooter">
-			<fontSize>0.018</fontSize>
+			<fontSize>0.0205</fontSize>
 			<color>d5daf0</color>
 		</menuText>
 
 		<menuText name="menutext">
-			<fontSize>0.0195</fontSize>
+			<fontSize>0.0235</fontSize>
 			<color>f4f5fc</color>
 			<uppercase>false</uppercase>
-			<rowPadding>0.0085</rowPadding>
+			<rowPadding>0.0082</rowPadding>
 			<rowInset>0.014</rowInset>
-			<iconScale>1.7</iconScale>
-			<iconGap>0.02</iconGap>
+			<iconScale>1.9</iconScale>
+			<iconGap>0.022</iconGap>
+			<selectedScale>1.1</selectedScale>
 			<selectorImage>./glass/menusel.png</selectorImage>
-			<selectorCornerSize>22 22</selectorCornerSize>
+			<selectorCornerSize>44 44</selectorCornerSize>
 			<selectorInset>0.0035</selectorInset>
 			<selectorColor>ffffffd0</selectorColor>
 			<selectedColor>ffffff</selectedColor>
@@ -430,14 +432,14 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</menuText>
 
 		<menuTextSmall name="menutextsmall">
-			<fontSize>0.016</fontSize>
+			<fontSize>0.019</fontSize>
 			<color>cfd5ee</color>
 		</menuTextSmall>
 
 		<menuButton name="menubutton">
 			<path>./glass/menubtn.png</path>
 			<filledPath>./glass/menusel.png</filledPath>
-			<cornerSize>22 22</cornerSize>
+			<cornerSize>44 44</cornerSize>
 		</menuButton>
 
 		<menuGroup name="menugroup">
@@ -445,7 +447,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<backgroundColor>00000000</backgroundColor>
 			<separatorColor>00000000</separatorColor>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
-			<fontSize>0.0175</fontSize>
+			<fontSize>0.0205</fontSize>
 		</menuGroup>
 
 	</view>

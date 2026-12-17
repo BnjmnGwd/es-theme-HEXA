@@ -114,13 +114,13 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		</image>
 		<!-- FOOTER -->
 		<image name="glassFooter" extra="true">
-			<path>./glass/tod/{global:timeScene}/footHomeL.png</path>
+			<path>./glass/tod/{global:timeScene}/footL.png</path>
 			<pos>0.0052 0.9037</pos>
 			<size>0.625 0.0926</size>
 			<zIndex>110</zIndex>
 		</image>
 		<image name="glassFooterR" extra="true">
-			<path>./glass/tod/{global:timeScene}/footHomeR.png</path>
+			<path>./glass/tod/{global:timeScene}/footR.png</path>
 			<pos>0.6198 0.9037</pos>
 			<size>0.375 0.0926</size>
 			<zIndex>110</zIndex>
@@ -159,7 +159,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<text>{system:fullName}  ·  {system:total} games</text>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0225</fontSize>
-			<color>ffffff</color>
+			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.8073 0.95</pos>
 			<origin>0.5 0.5</origin>
@@ -182,25 +182,25 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<view name="basic,detailed,grid,gamecarousel" ifSubset="uiStyle:glass">
 
 		<!-- slimmer footer so it clears the artwork above it -->
-		<image name="glassFooter" extra="true">
-			<path>./glass/tod/{global:timeScene}/footListL.png</path>
+		<image name="pinnedFooterL" extra="true">
+			<path>./glass/tod/{global:timeScene}/footL.png</path>
 			<pos>0.0052 0.9037</pos>
 			<size>0.625 0.0926</size>
 			<zIndex>110</zIndex>
 		</image>
-		<image name="glassFooterR" extra="true">
-			<path>./glass/tod/{global:timeScene}/footListR.png</path>
+		<image name="pinnedFooterR" extra="true">
+			<path>./glass/tod/{global:timeScene}/footR.png</path>
 			<pos>0.6198 0.9037</pos>
 			<size>0.375 0.0926</size>
 			<zIndex>110</zIndex>
 		</image>
 
 		<!-- the right footer widget : total time played on the highlighted game -->
-		<text name="glassPlayTime" extra="true">
+		<text name="pinnedPlayTime" extra="true">
 			<text>{game:gametime} == 0 ? "Not played yet" : "Played for " + expandseconds({game:gametime})</text>
 			<fontPath>./fonts/Inter-SemiBold.otf</fontPath>
 			<fontSize>0.0225</fontSize>
-			<color>ffffff</color>
+			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<glowColor>00000000</glowColor>
 			<pos>0.8073 0.95</pos>
 			<origin>0.5 0.5</origin>
@@ -259,8 +259,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<image name="gamesZoneBack" extra="true">
 			<path>./glass/tod/{global:timeScene}/listPanel.png</path>
 			<origin>0 0</origin>
-			<pos>0.6198 0.0222</pos>
-			<size>0.375 0.8852</size>
+			<pos>0.6094 0.0037</pos>
+			<size>0.3958 0.9222</size>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<tile>false</tile>
@@ -296,8 +296,8 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<image name="gamesZoneBack" extra="true">
 			<path>./glass/tod/{global:timeScene}/listPanelB.png</path>
 			<origin>0 0</origin>
-			<pos>0.3854 0.0222</pos>
-			<size>0.6094 0.8852</size>
+			<pos>0.375 0.0037</pos>
+			<size>0.6302 0.9222</size>
 			<color>ffffff</color>
 			<colorEnd>ffffff</colorEnd>
 			<zIndex>12</zIndex>
@@ -351,15 +351,23 @@ The top band of the system view (the first 16% of the height) is kept free for t
 		<text name="logoContainer" extra="true"><offsetY>-0.036</offsetY></text>
 		<image name="logo"><offsetY>-0.05</offsetY><scale>0.93</scale><scaleOrigin>0.5 0</scaleOrigin></image>
 
-		<!-- game information on a darker glass panel -->
-		<image name="glassInfo" extra="true">
-			<path>./glass/tod/{global:timeScene}/infoPanel.png</path>
-			<pos>-0.0031 0.0130</pos>
-			<size>0.3823 0.3685</size>
-			<zIndex>8</zIndex>
+		<!-- the text area is darker than the rest of the background (no panel) -->
+		<image name="glassTextShade" extra="true">
+			<path>./glass/textShade.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<zIndex>3</zIndex>
 		</image>
 
+		<!-- the static TV behind the box art is gone : box art on top, game logo beneath it, the text to the left -->
+		<image name="tvMix,backTvMix,backTvMixblack,tvShadow" extra="true"><visible>false</visible></image>
+		<video name="fxMix" extra="true"><visible>false</visible></video>
+		<image name="md_thumbnail"><visible>false</visible></image>
+		<image name="line,line2" extra="true"><visible>false</visible></image>
+
 		<text name="md_description">
+			<size>0.415 0.235</size>
+			<pos>0.0134375 0.172</pos>
 			<fontSize>0.0215</fontSize>
 			<fontSize ifSubset="descriptionFontSize:0.018" tinyScreen="false">0.0215</fontSize>
 			<fontSize ifSubset="descriptionFontSize:0.020" tinyScreen="false">0.0235</fontSize>
@@ -385,24 +393,73 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 		<image name="md_flag,ghost_flag">
 			<maxSize>0.032 0.03</maxSize>
+			<pos>0.08 0.150</pos>
 		</image>
 		<text name="md_players">
 			<fontSize>0.03</fontSize>
 			<size>0.045 0.03</size>
 			<color>ffffff</color>
 			<glowColor>00000000</glowColor>
-			<pos>0.113 0.112</pos>
+			<pos>0.113 0.150</pos>
 		</text>
-		<image name="md_manual,md_nomanual,ghost_manual"><maxSize>0.03 0.03</maxSize><pos>0.15 0.112</pos></image>
-		<image name="md_savestate,md_nosavestate,ghost_savestate"><maxSize>0.03 0.03</maxSize><pos>0.182 0.112</pos></image>
-		<image name="md_cheevos,md_notcheevos,ghost_cheevos"><maxSize>0.03 0.03</maxSize><pos>0.214 0.112</pos></image>
-		<image name="md_kidgame,md_notkidgame,ghost_kidgame"><maxSize>0.03 0.03</maxSize><pos>0.246 0.112</pos></image>
-		<image name="md_hidden,ghost_hidden"><maxSize>0.03 0.03</maxSize><pos>0.278 0.112</pos></image>
+		<image name="md_manual,md_nomanual,ghost_manual"><maxSize>0.03 0.03</maxSize><pos>0.15 0.150</pos></image>
+		<image name="md_savestate,md_nosavestate,ghost_savestate"><maxSize>0.03 0.03</maxSize><pos>0.182 0.150</pos></image>
+		<image name="md_cheevos,md_notcheevos,ghost_cheevos"><maxSize>0.03 0.03</maxSize><pos>0.214 0.150</pos></image>
+		<image name="md_kidgame,md_notkidgame,ghost_kidgame"><maxSize>0.03 0.03</maxSize><pos>0.246 0.150</pos></image>
+		<image name="md_hidden,ghost_hidden"><maxSize>0.03 0.03</maxSize><pos>0.278 0.150</pos></image>
 		<image name="ghost_manual,ghost_savestate,ghost_cheevos,ghost_kidgame,ghost_hidden" extra="true"><color>ffffff55</color></image>
 		<image name="md_manual,md_savestate,md_cheevos,md_kidgame,md_hidden"><color>ffffff</color></image>
 
-		<!-- the box art a little smaller -->
-		<image name="md_image"><size>0.165 0.25</size></image>
+		<!-- box art top centre of the free area, the logo beneath it -->
+		<image name="md_image">
+			<origin>0.5 0</origin>
+			<pos>0.525 0.045</pos>
+			<size>0 0.265</size>
+		</image>
+
+		<image name="md_marquee" ifSubset="previewDisplay:displayMix">
+			<storyboard event="open" repeatAt="2000">
+				<animation property="opacity" from="0" to="0" duration="1000" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1000"/>
+				<animation property="origin" to="0.5 0" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="scale" to="0.3" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="y" to="0.318" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="x" to="0.525" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="offsetX" from="-0.05" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="rotation" from="0" to="-2" duration="60" mode="bump" autoreverse="true" begin="3000"/>
+				<animation property="rotation" from="0" to="2" duration="60" mode="bump" autoreverse="true" begin="3120"/>
+				<animation property="color" from="ffffff" to="ffffff" duration="60" mode="easeOut" begin="6000"/>
+			</storyboard>
+			<storyboard event="activateNext" repeatAt="2000">
+				<animation property="color" from="ffffff00" to="ffffff" duration="250" mode="easeOut"/>
+				<animation property="opacity" from="0" to="0" duration="1000" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1000"/>
+				<animation property="origin" to="0.5 0" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="scale" to="0.3" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="y" to="0.318" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="x" to="0.525" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="offsetX" from="-0.05" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="rotation" from="0" to="-2" duration="60" mode="bump" autoreverse="true" begin="3000"/>
+				<animation property="rotation" from="0" to="2" duration="60" mode="bump" autoreverse="true" begin="3120"/>
+				<animation property="color" from="ffffff" to="ffffff" duration="60" mode="easeOut" begin="6000"/>
+			</storyboard>
+			<storyboard event="activatePrev" repeatAt="2000">
+				<animation property="color" from="ffffff00" to="ffffff" duration="250" mode="easeOut"/>
+				<animation property="opacity" from="0" to="0" duration="1000" mode="easeOut"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1000"/>
+				<animation property="origin" to="0.5 0" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="scale" to="0.3" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="y" to="0.318" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="x" to="0.525" duration="1" mode="easeOut" begin="1000"/>
+				<animation property="opacity" from="0" to="1" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="offsetX" from="-0.05" duration="250" mode="easeOut" begin="1001"/>
+				<animation property="rotation" from="0" to="-2" duration="60" mode="bump" autoreverse="true" begin="3000"/>
+				<animation property="rotation" from="0" to="2" duration="60" mode="bump" autoreverse="true" begin="3120"/>
+				<animation property="color" from="ffffff" to="ffffff" duration="60" mode="easeOut" begin="6000"/>
+			</storyboard>
+		</image>
 
 		<text name="glassHeadName" extra="true">
 			<text>${system.fullName}</text>
@@ -542,6 +599,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	<!-- ink and panel per time-of-day scene : dark on the bright scenes, white at night -->
 	<view name="menu_day" ifSubset="uiStyle:glass">
 
+		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<helpsystem name="help">
+			<textColor>18233f</textColor>
+			<iconColor>18233f</iconColor>
+		</helpsystem>
+
 		<menuBackground name="menubg">
 			<path>./glass/tod/day/popup.png</path>
 			<menuPath>./glass/tod/day/menubg.png</menuPath>
@@ -571,6 +634,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	</view>
 	<view name="menu_sunrise" ifSubset="uiStyle:glass">
+
+		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<helpsystem name="help">
+			<textColor>2a2140</textColor>
+			<iconColor>2a2140</iconColor>
+		</helpsystem>
 
 		<menuBackground name="menubg">
 			<path>./glass/tod/sunrise/popup.png</path>
@@ -602,6 +671,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 	</view>
 	<view name="menu_dusk" ifSubset="uiStyle:glass">
 
+		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<helpsystem name="help">
+			<textColor>2d1f3d</textColor>
+			<iconColor>2d1f3d</iconColor>
+		</helpsystem>
+
 		<menuBackground name="menubg">
 			<path>./glass/tod/dusk/popup.png</path>
 			<menuPath>./glass/tod/dusk/menubg.png</menuPath>
@@ -631,6 +706,12 @@ The top band of the system view (the first 16% of the height) is kept free for t
 
 	</view>
 	<view name="menu_night" ifSubset="uiStyle:glass">
+
+		<!-- the footer prompts follow the scene like the widgets : dark ink on the pale glass, white at night -->
+		<helpsystem name="help">
+			<textColor>ffffff</textColor>
+			<iconColor>ffffff</iconColor>
+		</helpsystem>
 
 		<menuBackground name="menubg">
 			<path>./glass/tod/night/popup.png</path>

@@ -482,7 +482,7 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		     Not an extra : the system view doesn't draw it, the album art screen does. -->
 		<image name="albumartBackground">
 			<path>./glass/tod/{global:timeScene}/art.jpg</path>
-			<color>ffffff</color>
+			<color>6e6e6e</color>
 		</image>
 
 	</view>

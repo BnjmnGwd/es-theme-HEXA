@@ -270,7 +270,9 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 		</image>
 
 		<!-- EQUALISER : a glass panel with bars that dance while music plays (eqBarN), flat otherwise (eqBarNFlat). Not focusable.
-		     Rectangles draw down from their pos whatever the origin, so the bars animate y with h to grow upwards. -->
+		     Rectangles draw down from their pos whatever the origin, so the bars animate y with h to grow upwards.
+		     sync="global" : every system has its own copy of the bars, and without it each copy starts over when the carousel
+		     moves onto it ("begin" is then the bar's place in the cycle). -->
 		<image name="eqGlass" extra="true">
 			<path>./glass/tod/{global:timeScene}/eqPanel.png</path>
 			<pos>0.12083 0.0037</pos>
@@ -285,8 +287,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0112" to="0.0333" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0999" to="0.0778" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0112" to="0.0333" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0999" to="0.0778" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar1Flat" extra="true">
@@ -303,8 +305,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0125" to="0.0380" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0986" to="0.0731" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0125" to="0.0380" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0986" to="0.0731" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar2Flat" extra="true">
@@ -321,8 +323,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0095" to="0.0395" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.1016" to="0.0716" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0095" to="0.0395" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.1016" to="0.0716" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar3Flat" extra="true">
@@ -339,8 +341,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0118" to="0.0482" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0993" to="0.0629" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0118" to="0.0482" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0993" to="0.0629" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar4Flat" extra="true">
@@ -357,8 +359,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0131" to="0.0508" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0980" to="0.0603" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0131" to="0.0508" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0980" to="0.0603" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar5Flat" extra="true">
@@ -375,8 +377,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0152" to="0.0310" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0959" to="0.0801" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0152" to="0.0310" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0959" to="0.0801" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar6Flat" extra="true">
@@ -393,8 +395,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0102" to="0.0326" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.1009" to="0.0785" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0102" to="0.0326" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.1009" to="0.0785" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar7Flat" extra="true">
@@ -411,8 +413,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0104" to="0.0428" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.1007" to="0.0683" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0104" to="0.0428" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.1007" to="0.0683" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar8Flat" extra="true">
@@ -429,8 +431,8 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			<visible>{music:playing}</visible>
 			<zIndex>103</zIndex>
 			<storyboard repeat="infinite">
-				<animation property="h" from="0.0126" to="0.0314" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite"/>
-				<animation property="y" from="0.0985" to="0.0797" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite"/>
+				<animation property="h" from="0.0126" to="0.0314" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
+				<animation property="y" from="0.0985" to="0.0797" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
 		</rectangle>
 		<rectangle name="eqBar9Flat" extra="true">

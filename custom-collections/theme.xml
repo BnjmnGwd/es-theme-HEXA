@@ -8,5 +8,17 @@ By Helmic
 <formatVersion>7</formatVersion>
 
 	<include>./../theme.xml</include>
-	
+
+	<!-- glass style : the TV of a collection is smaller so it stays clear of the description -->
+	<view name="detailed" ifSubset="uiStyle:glass">
+		<image name="videoContainer" extra="true"><scale>0.8</scale></image>
+		<image name="videoBackFrame" extra="true"><pos>0.2281 0.6527</pos><size>0.2833 0.3778</size></image>
+		<image name="randomVideosFx" extra="true"><pos>0.2281 0.6527</pos><size>0.2833 0.3778</size></image>
+		<video name="md_video">
+			<pos>0.2281 0.6527</pos>
+			<size ifSubset="randomRatio:stretched">0.2833 0.3778</size>
+			<maxSize ifSubset="randomRatio:original">0.2833 0.3778</maxSize>
+		</video>
+	</view>
+
 </theme>

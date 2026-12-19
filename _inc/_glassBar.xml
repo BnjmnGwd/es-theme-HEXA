@@ -269,18 +269,25 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 			</storyboard>
 		</image>
 
-		<!-- EQUALISER : a glass panel with bars that dance while music plays (eqBarN), flat otherwise (eqBarNFlat). Not focusable.
+		<!-- EQUALISER : a glass panel with bars that dance while music plays (widgeteqBarN), flat otherwise (widgeteqBarNFlat). A button of the widget row like the others: it opens the equaliser settings (BatEQ).
 		     Rectangles draw down from their pos whatever the origin, so the bars animate y with h to grow upwards.
 		     sync="global" : every system has its own copy of the bars, and without it each copy starts over when the carousel
 		     moves onto it ("begin" is then the bar's place in the cycle). -->
-		<image name="eqGlass" extra="true">
+		<image name="widgeteqGlass" extra="true">
 			<path>./glass/tod/{global:timeScene}/eqPanel.png</path>
 			<pos>0.12083 0.0037</pos>
 			<size>0.15417 0.163</size>
 			<color>ffffff</color>
+			<scaleOrigin>0.5 0.5</scaleOrigin>
 			<zIndex>101</zIndex>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</image>
-		<rectangle name="eqBar1" extra="true">
+		<rectangle name="widgeteqBar1" extra="true">
 			<pos>0.15365 0.0999</pos>
 			<size>0.0052 0.0112</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -290,15 +297,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0112" to="0.0333" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0999" to="0.0778" begin="18" duration="488" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>8.512 -1.313</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar1Flat" extra="true">
+		<rectangle name="widgeteqBar1Flat" extra="true">
 			<pos>0.15365 0.0999</pos>
 			<size>0.0052 0.0112</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>8.512 -1.313</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar2" extra="true">
+		<rectangle name="widgeteqBar2" extra="true">
 			<pos>0.16406 0.0986</pos>
 			<size>0.0052 0.0125</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -308,15 +329,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0125" to="0.0380" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0986" to="0.0731" begin="126" duration="298" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>6.511 -1.072</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar2Flat" extra="true">
+		<rectangle name="widgeteqBar2Flat" extra="true">
 			<pos>0.16406 0.0986</pos>
 			<size>0.0052 0.0125</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>6.511 -1.072</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar3" extra="true">
+		<rectangle name="widgeteqBar3" extra="true">
 			<pos>0.17448 0.1016</pos>
 			<size>0.0052 0.0095</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -326,15 +361,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0095" to="0.0395" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.1016" to="0.0716" begin="22" duration="302" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>4.507 -1.726</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar3Flat" extra="true">
+		<rectangle name="widgeteqBar3Flat" extra="true">
 			<pos>0.17448 0.1016</pos>
 			<size>0.0052 0.0095</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>4.507 -1.726</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar4" extra="true">
+		<rectangle name="widgeteqBar4" extra="true">
 			<pos>0.18490 0.0993</pos>
 			<size>0.0052 0.0118</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -344,15 +393,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0118" to="0.0482" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0993" to="0.0629" begin="55" duration="319" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>2.503 -1.195</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar4Flat" extra="true">
+		<rectangle name="widgeteqBar4Flat" extra="true">
 			<pos>0.18490 0.0993</pos>
 			<size>0.0052 0.0118</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>2.503 -1.195</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar5" extra="true">
+		<rectangle name="widgeteqBar5" extra="true">
 			<pos>0.19531 0.0980</pos>
 			<size>0.0052 0.0131</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -362,15 +425,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0131" to="0.0508" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0980" to="0.0603" begin="99" duration="464" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>0.501 -0.977</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar5Flat" extra="true">
+		<rectangle name="widgeteqBar5Flat" extra="true">
 			<pos>0.19531 0.0980</pos>
 			<size>0.0052 0.0131</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>0.501 -0.977</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar6" extra="true">
+		<rectangle name="widgeteqBar6" extra="true">
 			<pos>0.20573 0.0959</pos>
 			<size>0.0052 0.0152</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -380,15 +457,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0152" to="0.0310" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0959" to="0.0801" begin="72" duration="554" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>-1.503 -0.704</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar6Flat" extra="true">
+		<rectangle name="widgeteqBar6Flat" extra="true">
 			<pos>0.20573 0.0959</pos>
 			<size>0.0052 0.0152</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>-1.503 -0.704</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar7" extra="true">
+		<rectangle name="widgeteqBar7" extra="true">
 			<pos>0.21615 0.1009</pos>
 			<size>0.0052 0.0102</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -398,15 +489,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0102" to="0.0326" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.1009" to="0.0785" begin="204" duration="378" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>-3.507 -1.539</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar7Flat" extra="true">
+		<rectangle name="widgeteqBar7Flat" extra="true">
 			<pos>0.21615 0.1009</pos>
 			<size>0.0052 0.0102</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>-3.507 -1.539</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar8" extra="true">
+		<rectangle name="widgeteqBar8" extra="true">
 			<pos>0.22656 0.1007</pos>
 			<size>0.0052 0.0104</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -416,15 +521,29 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0104" to="0.0428" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.1007" to="0.0683" begin="93" duration="484" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>-5.509 -1.490</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar8Flat" extra="true">
+		<rectangle name="widgeteqBar8Flat" extra="true">
 			<pos>0.22656 0.1007</pos>
 			<size>0.0052 0.0104</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>-5.509 -1.490</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar9" extra="true">
+		<rectangle name="widgeteqBar9" extra="true">
 			<pos>0.23698 0.0985</pos>
 			<size>0.0052 0.0126</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
@@ -434,13 +553,27 @@ elements of _nowplaying.xml, so it is included after it. 16:9 layout.
 				<animation property="h" from="0.0126" to="0.0314" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 				<animation property="y" from="0.0985" to="0.0797" begin="51" duration="299" mode="easeInOut" autoReverse="true" repeat="infinite" sync="global"/>
 			</storyboard>
+			<scaleOrigin>-7.512 -1.056</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
-		<rectangle name="eqBar9Flat" extra="true">
+		<rectangle name="widgeteqBar9Flat" extra="true">
 			<pos>0.23698 0.0985</pos>
 			<size>0.0052 0.0126</size>
 			<color>({global:timeScene} == "night" ? (0 - 1) : 455491839)</color>
 			<visible>!{music:playing}</visible>
 			<zIndex>103</zIndex>
+			<scaleOrigin>-7.512 -1.056</scaleOrigin>
+			<storyboard event="focus">
+				<animation property="scale" from="1" to="1.08" duration="200" mode="easeOut"/>
+			</storyboard>
+			<storyboard event="unfocus">
+				<animation property="scale" from="1.08" to="1" duration="200" mode="easeOut"/>
+			</storyboard>
 		</rectangle>
 
 		<!-- CLOCK : the time, larger, with the date under it (the corner clock is hidden on the glass style) -->

@@ -730,7 +730,7 @@ The top band of the system view (the first 16% of the height) is kept free for t
 			<cornerSize>40 40</cornerSize>
 			<menuPath>./glass/tod/night/menubg.png</menuPath>
 			<menuCornerSize>160 160</menuCornerSize>
-			<color>ffffffe6</color>
+			<color>ffffffff</color>
 			<designHeight>2160</designHeight>
 			<width>0.62</width>
 			<maxHeight>0.77</maxHeight>
